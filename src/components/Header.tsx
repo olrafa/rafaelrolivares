@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import title from "../assets/title.png";
+import icon from "../assets/icon.png";
 import type { SectionProps } from "./Section";
 
 type HeaderProps = {
@@ -15,15 +15,13 @@ const Header = ({ sections }: HeaderProps) => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-md border-b border-[#FF851B]/20">
-      <div className="mx-auto max-w-7xl px-4 py-4 sm:px-8">
+      <div className="mx-auto max-w-7xl px-4 py-4 h-20 sm:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center">
             <a href="/" className="group">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 bg-gradient-to-br from-[#FF851B] to-[#ff9a3d] flex items-center justify-center">
-                  <span className="text-black font-bold text-lg">R</span>
-                </div>
+                <img src={icon.src} width={30} height={30}/>
                 <div className="hidden sm:block">
                   <span className="text-[#FF851B] font-bold text-lg">
                     RAFAEL OLIVARES
