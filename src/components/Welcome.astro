@@ -1,0 +1,12 @@
+---
+import Landing from '../components/Landing';
+
+export interface Props {
+  sections: any[];
+}
+
+const { sections } = Astro.props;
+---
+<Landing sections={sections} client:load/>
+
+

@@ -1,0 +1,12 @@
+---
+import Welcome from '../components/Welcome.astro';
+import Layout from '../layouts/Layout.astro';
+import { getSections } from '../configs';
+
+// Fetch sections data at build time
+const sections = getSections();
+---
+
+<Layout>
+	<Welcome sections={sections} />
+</Layout>
