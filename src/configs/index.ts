@@ -1,5 +1,5 @@
 import type { SectionProps } from "../components/Section";
-import foto from "../assets/DSC02228.jpg";
+import foto from "../assets/map-unsplash.jpg";
 
 const PLANNING = {
   title: "Sobre Mim",

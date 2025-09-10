@@ -62,12 +62,13 @@ const Section = ({
                     <div className="absolute inset-0 bg-gradient-to-br from-black/20 to-transparent"></div>
 
                     {/* Map overlay effect */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/10 to-[#FF851B]/20"></div>
+                    {/* <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/10 to-[#FF851B]/20"></div> */}
 
                     {/* Tech overlay */}
-                    <div className="absolute top-4 right-4 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
-                      <span className="text-[#FF851B] text-xs font-mono uppercase tracking-wider">
-                        GIS
+                    <div className="absolute bottom-2 right-2 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
+                      <span className="text-[#FF851B] text-xs font-mono tracking-wider">
+                      <a href="https://unsplash.com/@glenncarstenspeters?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Glenn Carstens-Peters</a> - <a href="https://unsplash.com/photos/person-writing-on-white-paper-ZWD3Dx6aUJg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+      
                       </span>
                     </div>
                   </div>
