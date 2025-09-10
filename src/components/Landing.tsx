@@ -11,7 +11,7 @@ const Landing = ({ sections }: LandingProps) => (
   <main className="archivo flex h-full flex-col items-center">
     <Header sections={sections} />
     <Hero />
-    <div className="mx-auto w-full max-w-6xl">
+    <div className="mx-auto w-full">
       {sections.map((section, index) => (
         <Section key={section.anchor} {...section} index={index} />
       ))}

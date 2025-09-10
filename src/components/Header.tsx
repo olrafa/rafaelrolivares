@@ -14,111 +14,131 @@ const Header = ({ sections }: HeaderProps) => {
   const handleClick = () => setOpen(false);
 
   return (
-    <header className="relative flex w-full items-center justify-between bg-top bg-repeat px-4 py-6 sm:px-8">
-      {/* Main Logo */}
-      <div className="flex items-center">
-        <a href="/">
-          <img
-            src={title.src}
-            alt="Rafael Olivares - Desenvolvedor Full‑Stack & GIS"
-            className="h-6 w-auto transition-transform hover:scale-105"
-          />
-        </a>
-      </div>
+    <header className="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-md border-b border-[#FF851B]/20">
+      <div className="mx-auto max-w-7xl px-4 py-4 sm:px-8">
+        <div className="flex items-center justify-between">
+          {/* Logo */}
+          <div className="flex items-center">
+            <a href="/" className="group">
+              <div className="flex items-center space-x-3">
+                <div className="w-10 h-10 bg-gradient-to-br from-[#FF851B] to-[#ff9a3d] flex items-center justify-center">
+                  <span className="text-black font-bold text-lg">R</span>
+                </div>
+                <div className="hidden sm:block">
+                  <span className="text-[#FF851B] font-bold text-lg">
+                    RAFAEL OLIVARES
+                  </span>
+                  <div className="text-xs text-white/70 uppercase tracking-wider">
+                    GIS DEVELOPER
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
 
-      {/* Desktop Menu */}
-      <nav className="hidden gap-8 font-medium text-[#FF851B] uppercase md:flex">
-        {sections.map(({ menu, anchor }) => (
-          <a
-            href={`#${anchor}`}
-            onClick={handleClick}
-            key={anchor}
-            className="group relative transition-colors duration-200 hover:text-white"
+          {/* Desktop Navigation */}
+          <nav className="hidden md:flex items-center space-x-8">
+            {sections.map(({ menu, anchor }) => (
+              <a
+                href={`#${anchor}`}
+                onClick={handleClick}
+                key={anchor}
+                className="group relative text-[#FF851B] font-medium uppercase tracking-wider text-sm hover:text-white transition-colors duration-300"
+              >
+                {menu}
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[#FF851B] to-[#ff9a3d] transition-all duration-300 group-hover:w-full"></span>
+              </a>
+            ))}
+          </nav>
+
+          {/* Social Links */}
+          <div className="hidden md:flex items-center space-x-4">
+            <a
+              href="https://github.com/olrafa"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 bg-black/50 border border-[#FF851B]/30 flex items-center justify-center text-[#FF851B] hover:bg-[#FF851B] hover:text-black transition-all duration-300"
+              aria-label="GitHub"
+            >
+              <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/rafaelrolivares"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-10 h-10 bg-black/50 border border-[#FF851B]/30 flex items-center justify-center text-[#FF851B] hover:bg-[#FF851B] hover:text-black transition-all duration-300"
+              aria-label="LinkedIn"
+            >
+              <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </div>
+
+          {/* Mobile Menu Button */}
+          <button
+            onClick={handleOpenMenu}
+            className="md:hidden w-10 h-10 bg-black/50 border border-[#FF851B]/30 flex items-center justify-center text-[#FF851B] hover:bg-[#FF851B] hover:text-black transition-all duration-300"
+            aria-label="Toggle menu"
           >
-            {menu}
-            <span className="absolute -bottom-1 left-0 h-0.5 w-0 bg-white transition-all duration-200 group-hover:w-full"></span>
-          </a>
-        ))}
-      </nav>
+            {open ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
 
-      {/* Social Links */}
-      <div className="hidden gap-4 md:flex">
-        <a
-          href="https://github.com/olrafa"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#FF851B] transition-colors duration-200 hover:text-white"
-          aria-label="GitHub"
+        {/* Mobile Menu */}
+        <div
+          className={`md:hidden mt-4 pb-4 border-t border-[#FF851B]/20 transition-all duration-300 ${
+            open ? "opacity-100 max-h-96" : "opacity-0 max-h-0 overflow-hidden"
+          }`}
         >
-          <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-          </svg>
-        </a>
-        <a
-          href="https://www.linkedin.com/in/rafaelrolivares"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-[#FF851B] transition-colors duration-200 hover:text-white"
-          aria-label="LinkedIn"
-        >
-          <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-          </svg>
-        </a>
-      </div>
+          <nav className="flex flex-col space-y-4 pt-4">
+            {sections.map(({ menu, anchor }) => (
+              <a
+                href={`#${anchor}`}
+                onClick={handleClick}
+                key={anchor}
+                className="text-[#FF851B] font-medium uppercase tracking-wider text-sm hover:text-white transition-colors duration-300 py-2"
+              >
+                {menu}
+              </a>
+            ))}
 
-      {/* Mobile Menu Button */}
-      <button
-        onClick={handleOpenMenu}
-        className="relative z-40 p-2 text-[#FF851B] transition-colors hover:text-white md:hidden"
-        aria-label="Toggle menu"
-      >
-        {open ? <X size={28} /> : <Menu size={28} />}
-      </button>
-
-      {/* Mobile Menu Drawer */}
-      <div
-        className={`absolute top-full right-0 left-0 z-50 flex flex-col items-center gap-6 bg-[#222222] py-8 text-[#FF851B] uppercase shadow-xl transition-all duration-300 md:hidden ${
-          open
-            ? "translate-y-0 opacity-95"
-            : "pointer-events-none -translate-y-4 opacity-0"
-        }`}
-      >
-        {sections.map(({ menu, anchor }) => (
-          <a
-            href={`#${anchor}`}
-            onClick={handleClick}
-            key={anchor}
-            className="font-medium transition-colors duration-200 hover:text-white"
-          >
-            {menu}
-          </a>
-        ))}
-
-        {/* Mobile Social Links */}
-        <div className="flex gap-6 pt-4">
-          <a
-            href="https://github.com/olrafa"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[#FF851B] transition-colors duration-200 hover:text-white"
-            aria-label="GitHub"
-          >
-            <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-            </svg>
-          </a>
-          <a
-            href="https://www.linkedin.com/in/rafaelrolivares"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[#FF851B] transition-colors duration-200 hover:text-white"
-            aria-label="LinkedIn"
-          >
-            <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-            </svg>
-          </a>
+            {/* Mobile Social Links */}
+            <div className="flex space-x-4 pt-4">
+              <a
+                href="https://github.com/olrafa"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-black/50 border border-[#FF851B]/30 flex items-center justify-center text-[#FF851B] hover:bg-[#FF851B] hover:text-black transition-all duration-300"
+                aria-label="GitHub"
+              >
+                <svg
+                  className="h-5 w-5"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                </svg>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/rafaelrolivares"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-black/50 border border-[#FF851B]/30 flex items-center justify-center text-[#FF851B] hover:bg-[#FF851B] hover:text-black transition-all duration-300"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  className="h-5 w-5"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+            </div>
+          </nav>
         </div>
       </div>
     </header>

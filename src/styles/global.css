@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
 body {
-  background-color: #222222;
-  color: #FF851B;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0f0f0f 100%);
+  color: #ff851b;
   font-family: "Inter", sans-serif;
   font-weight: 400;
   line-height: 1.6;
   position: relative;
+  overflow-x: hidden;
 }
 
 .archivo {
@@ -15,40 +16,181 @@ body {
   font-style: normal;
 }
 
+/* Modern geometric patterns */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    45deg,
+    transparent 25%,
+    rgba(255, 133, 27, 0.03) 25%,
+    rgba(255, 133, 27, 0.03) 50%,
+    transparent 50%,
+    transparent 75%,
+    rgba(255, 133, 27, 0.03) 75%
+  );
+  background-size: 60px 60px;
+  pointer-events: none;
+  z-index: -1;
+}
+
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
 }
 
-/* Custom scrollbar */
+/* Modern scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #222222;
+  background: #1a1a1a;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #FF851B;
-  border-radius: 4px;
+  background: #ff851b;
+  border-radius: 0;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #FF851B;
+  background: #ff9a3d;
 }
 
 /* Enhanced focus states */
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #FF851B;
+  outline: 2px solid #ff851b;
   outline-offset: 2px;
 }
 
 /* Smooth transitions for all interactive elements */
 * {
   transition:
-    color 0.2s ease,
-    background-color 0.2s ease,
-    transform 0.2s ease;
+    color 0.3s ease,
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Modern button styles */
+.btn-primary {
+  background: linear-gradient(135deg, #ff851b 0%, #ff9a3d 100%);
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+  left: 100%;
+}
+
+/* Map-inspired grid */
+.map-grid {
+  background-image:
+    linear-gradient(rgba(255, 133, 27, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 133, 27, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Angular design elements */
+.angular-border {
+  clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 100%, 20px 100%);
+}
+
+.angular-border-reverse {
+  clip-path: polygon(20px 0, 100% 0, calc(100% - 20px) 100%, 0 100%);
+}
+
+/* Map placeholder styles */
+.map-placeholder {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  border: 2px solid #ff851b;
+  position: relative;
+  overflow: hidden;
+}
+
+.map-placeholder::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(rgba(255, 133, 27, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 133, 27, 0.1) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.map-placeholder::after {
+  content: "🗺️";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  opacity: 0.3;
+}
+
+/* Tech-inspired animations */
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(255, 133, 27, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 133, 27, 0.6);
+  }
+}
+
+.glow-effect {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Modern card styles */
+.modern-card {
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 26, 0.8) 0%,
+    rgba(15, 15, 15, 0.9) 100%
+  );
+  border: 1px solid rgba(255, 133, 27, 0.2);
+  backdrop-filter: blur(10px);
+  position: relative;
+}
+
+.modern-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ff851b, transparent);
 }

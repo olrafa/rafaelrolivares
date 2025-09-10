@@ -24,49 +24,129 @@ const Section = ({
 
   // Default content section
   return (
-    <section className="relative px-4 py-12 sm:px-8 md:py-16" id={anchor}>
-      <div className="relative z-10 mx-auto max-w-6xl">
-        <div className="mb-12 text-center">
-          <h2 className="relative mb-4 text-3xl font-bold text-[#FF851B] uppercase md:text-4xl">
-            {title}
-            <div className="absolute -bottom-2 left-1/2 h-1 w-16 -translate-x-1/2 transform rounded-full bg-white"></div>
-          </h2>
+    <section className="relative py-20 md:py-24" id={anchor}>
+      {/* Background pattern */}
+      <div className="absolute inset-0 map-grid opacity-5"></div>
+
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-8">
+        {/* Section Header */}
+        <div className="mb-16 text-center">
+          <div className="inline-block">
+            <h2 className="text-4xl font-bold text-[#FF851B] uppercase md:text-5xl tracking-wider mb-4">
+              {title}
+            </h2>
+            <div className="flex items-center justify-center space-x-4">
+              <div className="w-16 h-1 bg-gradient-to-r from-transparent to-[#FF851B]"></div>
+              <div className="w-3 h-3 bg-[#FF851B] transform rotate-45"></div>
+              <div className="w-16 h-1 bg-gradient-to-l from-transparent to-[#FF851B]"></div>
+            </div>
+          </div>
         </div>
 
+        {/* Content */}
         <div className="relative">
           {imageSrc ? (
-            // Layout with image - side by side on desktop, stacked on mobile
-            <div className="flex flex-col items-center gap-4 lg:flex-row lg:items-center">
-              {/* Image */}
-              <div className="order-1 lg:flex-[2]">
-                <div className="relative">
-                  <img
-                    src={imageSrc}
-                    alt={title}
-                    className="h-auto w-full rounded-2xl object-cover shadow-lg"
-                  />
+            // Layout with image - modern side by side
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              {/* Image/Map Placeholder */}
+              <div
+                className={`order-${index % 2 === 0 ? "1" : "2"} lg:order-${index % 2 === 0 ? "1" : "2"}`}
+              >
+                <div className="relative group">
+                  <div className="map-placeholder h-80 w-full relative overflow-hidden">
+                    <img
+                      src={imageSrc}
+                      alt={title}
+                      className="absolute inset-0 w-full h-full object-cover opacity-80"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-br from-black/20 to-transparent"></div>
+
+                    {/* Map overlay effect */}
+                    <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/10 to-[#FF851B]/20"></div>
+
+                    {/* Tech overlay */}
+                    <div className="absolute top-4 right-4 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
+                      <span className="text-[#FF851B] text-xs font-mono uppercase tracking-wider">
+                        GIS
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Floating elements */}
+                  <div className="absolute -top-4 -right-4 w-8 h-8 bg-[#FF851B] transform rotate-45 opacity-60"></div>
+                  <div className="absolute -bottom-4 -left-4 w-6 h-6 border border-[#FF851B] transform rotate-12 opacity-40"></div>
                 </div>
               </div>
 
               {/* Content */}
-              <div className="order-2 lg:flex-[3]">
-                <div
-                  className={`rounded-2xl p-6 md:p-8 ${"border border-[#FF851B]/20 bg-black/80 shadow-lg backdrop-blur-sm"}`}
-                >
-                  <p className="text-left text-base leading-relaxed font-light whitespace-pre-line text-white md:text-lg">
-                    {content}
-                  </p>
+              <div
+                className={`order-${index % 2 === 0 ? "2" : "1"} lg:order-${index % 2 === 0 ? "2" : "1"}`}
+              >
+                <div className="modern-card p-8 relative">
+                  <div className="space-y-6">
+                    <p className="text-white text-lg leading-relaxed font-light">
+                      {content}
+                    </p>
+
+                    {/* Tech tags */}
+                    <div className="flex flex-wrap gap-2 pt-4">
+                      {title === "Sobre Mim" &&
+                        ["Full-Stack", "GIS", "React", "Python"].map((tag) => (
+                          <span
+                            key={tag}
+                            className="px-3 py-1 bg-[#FF851B]/20 border border-[#FF851B]/30 text-[#FF851B] text-sm font-mono uppercase tracking-wider"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      {title === "Experiência" &&
+                        ["PostGIS", "Leaflet", "MapBox", "Node.js"].map(
+                          (tag) => (
+                            <span
+                              key={tag}
+                              className="px-3 py-1 bg-[#FF851B]/20 border border-[#FF851B]/30 text-[#FF851B] text-sm font-mono uppercase tracking-wider"
+                            >
+                              {tag}
+                            </span>
+                          )
+                        )}
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           ) : (
             // Default layout without image
-            <div
-              className={`rounded-2xl p-6 md:p-8 ${"border border-[#FF851B]/20 bg-black/80 shadow-lg backdrop-blur-sm"}`}
-            >
-              <p className="text-left text-base leading-relaxed font-light whitespace-pre-line text-white md:text-lg">
-                {content}
-              </p>
+            <div className="max-w-4xl mx-auto">
+              <div className="modern-card p-8 relative">
+                <div className="space-y-6">
+                  <p className="text-white text-lg leading-relaxed font-light">
+                    {content}
+                  </p>
+
+                  {/* Tech tags */}
+                  <div className="flex flex-wrap gap-2 pt-4">
+                    {title === "Sobre Mim" &&
+                      ["Full-Stack", "GIS", "React", "Python"].map((tag) => (
+                        <span
+                          key={tag}
+                          className="px-3 py-1 bg-[#FF851B]/20 border border-[#FF851B]/30 text-[#FF851B] text-sm font-mono uppercase tracking-wider"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    {title === "Experiência" &&
+                      ["PostGIS", "Leaflet", "MapBox", "Node.js"].map((tag) => (
+                        <span
+                          key={tag}
+                          className="px-3 py-1 bg-[#FF851B]/20 border border-[#FF851B]/30 text-[#FF851B] text-sm font-mono uppercase tracking-wider"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                  </div>
+                </div>
+              </div>
             </div>
           )}
         </div>
