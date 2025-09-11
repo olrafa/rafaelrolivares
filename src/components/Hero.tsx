@@ -26,7 +26,7 @@ const Hero = () => (
         </div>
 
         {/* Subtitle with modern styling */}
-        {/* <div className="max-w-4xl mx-auto">
+         <div className="max-w-4xl mx-auto">
           <p className="text-xl leading-relaxed text-white/90 md:text-2xl font-light">
             Desenvolvedor Full-Stack especializado em
             <span className="text-[#FF851B] font-semibold"> GIS</span> e
@@ -39,10 +39,10 @@ const Hero = () => (
             Criando soluções tecnológicas inovadoras para análise geoespacial e
             aplicações de mapeamento
           </p>
-        </div> */}
+        </div> 
 
         {/* Tech Stack Visualization */}
-{/*         <div className="flex flex-wrap justify-center gap-4 mt-12">
+       <div className="flex flex-wrap justify-center gap-4 mt-12">
           {["React", "Node.js", "Python", "PostGIS", "Leaflet", "MapBox"].map(
             (tech, index) => (
               <div
@@ -53,17 +53,17 @@ const Hero = () => (
               </div>
             )
           )}
-        </div> */}
+        </div> 
 
         {/* CTA Button */}
-{/*         <div className="mt-12">
+       <div className="mt-12">
           <a
             href="#contato"
             className="btn-primary inline-block px-12 py-4 text-lg font-bold uppercase tracking-wider hover:transform hover:scale-105 transition-all duration-300"
           >
             Iniciar Projeto
           </a>
-        </div> */}
+        </div>
 
         {/* Scroll indicator */}
 {/*         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">

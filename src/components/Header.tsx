@@ -36,7 +36,7 @@ const Header = ({ sections }: HeaderProps) => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
-            {/* {sections.map(({ menu, anchor }) => (
+             {sections.map(({ menu, anchor }) => (
               <a
                 href={`#${anchor}`}
                 onClick={handleClick}
@@ -46,7 +46,7 @@ const Header = ({ sections }: HeaderProps) => {
                 {menu}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[#FF851B] to-[#ff9a3d] transition-all duration-300 group-hover:w-full"></span>
               </a>
-            ))} */}
+            ))} 
           </nav>
 
           {/* Social Links */}
