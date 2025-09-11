@@ -14,11 +14,11 @@ const Hero = () => (
         <div className="relative">
           <h1 className="text-5xl leading-tight font-bold text-[#FF851B] uppercase md:text-6xl lg:text-7xl tracking-wider">
             <span className="block angular-border bg-gradient-to-r from-[#FF851B] to-[#ff9a3d] bg-clip-text text-transparent">
-              EM BREVE
-            </span>
-            {/* <span className="mt-4 block text-3xl font-light text-white normal-case md:text-4xl lg:text-5xl tracking-normal">
               Rafael Olivares
-            </span> */}
+            </span>
+            <span className="mt-4 block text-3xl font-light text-white normal-case md:text-4xl lg:text-5xl tracking-normal">
+              Desenvolvedor Full-Stack & GIS
+            </span>
           </h1>
 
           {/* Tech accent line */}
@@ -26,9 +26,9 @@ const Hero = () => (
         </div>
 
         {/* Subtitle with modern styling */}
-         <div className="max-w-4xl mx-auto">
+        <div className="max-w-4xl mx-auto">
           <p className="text-xl leading-relaxed text-white/90 md:text-2xl font-light">
-            Desenvolvedor Full-Stack especializado em
+            Geófrafo e desenvolvedor especializado em
             <span className="text-[#FF851B] font-semibold"> GIS</span> e
             <span className="text-[#FF851B] font-semibold">
               {" "}
@@ -36,14 +36,13 @@ const Hero = () => (
             </span>
           </p>
           <p className="mt-4 text-lg text-white/70 md:text-xl">
-            Criando soluções tecnológicas inovadoras para análise geoespacial e
-            aplicações de mapeamento
+            Profissional para aplicações de mapeamento e análise espacial
           </p>
-        </div> 
+        </div>
 
         {/* Tech Stack Visualization */}
-       <div className="flex flex-wrap justify-center gap-4 mt-12">
-          {["React", "Node.js", "Python", "PostGIS", "Leaflet", "MapBox"].map(
+        {/*         <div className="flex flex-wrap justify-center gap-4 mt-12">
+          {["React", "Node.js", "Python", "FastAPI", "Prisma", "PostGIS", "Leaflet", "MapBox", "OpenLayers"].map(
             (tech, index) => (
               <div
                 key={tech}
@@ -53,10 +52,10 @@ const Hero = () => (
               </div>
             )
           )}
-        </div> 
+        </div> */}
 
         {/* CTA Button */}
-       <div className="mt-12">
+        <div className="mt-12">
           <a
             href="#contato"
             className="btn-primary inline-block px-12 py-4 text-lg font-bold uppercase tracking-wider hover:transform hover:scale-105 transition-all duration-300"
@@ -66,7 +65,7 @@ const Hero = () => (
         </div>
 
         {/* Scroll indicator */}
-{/*         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        {/*         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
           <div className="w-6 h-10 border-2 border-[#FF851B] rounded-full flex justify-center">
             <div className="w-1 h-3 bg-[#FF851B] rounded-full mt-2 animate-pulse"></div>
           </div>
