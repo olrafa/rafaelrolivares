@@ -76,14 +76,14 @@ const Section = ({
                 className={`order-${index % 2 === 0 ? "2" : "1"} lg:order-${index % 2 === 0 ? "2" : "1"}`}
               >
                 <div className="modern-card p-8 relative">
-                  <div className="space-y-6">
-                    <p className="text-white text-lg leading-relaxed font-light">
+                  <div className="space-y-0">
+                    <p className="text-white text-lg leading-relaxed whitespace-pre-line font-light">
                       {content}
                     </p>
 
                     {/* Tech tags */}
                     <div className="flex flex-wrap gap-2 pt-4">
-                      {title === "Sobre Mim" &&
+                   {/*    {title === "Sobre Mim" &&
                         ["Full-Stack", "GIS", "React", "Python"].map((tag) => (
                           <span
                             key={tag}
@@ -91,7 +91,7 @@ const Section = ({
                           >
                             {tag}
                           </span>
-                        ))}
+                        ))} */}
                       {title === "Experiência" &&
                         ["PostGIS", "Leaflet", "MapBox", "Node.js"].map(
                           (tag) => (
@@ -113,7 +113,7 @@ const Section = ({
             <div className="max-w-4xl mx-auto">
               <div className="modern-card p-8 relative">
                 <div className="space-y-6">
-                  <p className="text-white text-lg leading-relaxed font-light">
+                  <p className="text-white text-lg leading-relaxed whitespace-pre-line font-light">
                     {content}
                   </p>
 

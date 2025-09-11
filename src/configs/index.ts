@@ -6,9 +6,11 @@ const PLANNING = {
   menu: "Sobre Mim",
   anchor: "sobre-mim",
   imageSrc: foto.src,
-  content: `Sou Rafael Olivares, desenvolvedor Full-Stack com especialização em GIS e dados espaciais. Minha paixão é criar soluções tecnológicas inovadoras que transformam dados geoespaciais em insights valiosos para empresas e organizações.
+  content: `Ajudo empresas e projetos a construir produtos. Trago experiência internacional como desenvolvedor full‑stack no universo JavaScript/TypeScript (principalmente React e Node) e Python, e com ferramentas, processos e bancos de dados GIS, como PostgreSQL/PostGIS.
 
-Com experiência em desenvolvimento web moderno, trabalho com tecnologias como React, Node.js, Python e bancos de dados espaciais. Minha expertise em GIS me permite desenvolver aplicações de mapeamento, análise geoespacial e sistemas de informação geográfica personalizados.`,
+Com ampla vivência em cargos de liderança, compreendo a importância de entregar qualidade dentro dos prazos estabelecidos. Sou focado em boas práticas de código, arquitetura escalável e na integração eficiente de dados espaciais.
+
+Se você procura um desenvolvedor confiável, que une expertise em desenvolvimento web moderno e conhecimento em geotecnologias, vamos conversar e descobrir como posso contribuir para o sucesso do seu projeto!`,
 };
 
 const CAROL = {
