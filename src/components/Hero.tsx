@@ -28,7 +28,7 @@ const Hero = () => (
         {/* Subtitle with modern styling */}
         <div className="max-w-4xl mx-auto">
           <p className="text-xl leading-relaxed text-white/90 md:text-2xl font-light">
-            Geófrafo e desenvolvedor especializado em
+            Geógrafo e desenvolvedor especializado em
             <span className="text-[#FF851B] font-semibold"> GIS</span> e
             <span className="text-[#FF851B] font-semibold">
               {" "}
@@ -36,7 +36,8 @@ const Hero = () => (
             </span>
           </p>
           <p className="mt-4 text-lg text-white/70 md:text-xl">
-            Profissional para aplicações de mapeamento e análise espacial
+            Desenvolvendo soluções tecnológicas para análise geoespacial e
+            sistemas de informação geográfica
           </p>
         </div>
 
@@ -60,7 +61,7 @@ const Hero = () => (
             href="#contato"
             className="btn-primary inline-block px-12 py-4 text-lg font-bold uppercase tracking-wider hover:transform hover:scale-105 transition-all duration-300"
           >
-            Iniciar Projeto
+            Entre em Contato
           </a>
         </div>
 
