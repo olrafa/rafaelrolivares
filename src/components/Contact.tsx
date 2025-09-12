@@ -20,101 +20,95 @@ const Contact = () => {
         </div>
 
         {/* Contact Content */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
-          {/* Contact Info */}
-          <div className="space-y-8">
-            <div className="modern-card p-8">
-              <h3 className="text-2xl font-bold text-[#FF851B] mb-6 uppercase tracking-wider">
-                Vamos Conversar
-              </h3>
-              <p className="text-white/80 text-lg leading-relaxed mb-8">
-                Pronto para transformar suas ideias em soluções tecnológicas
-                inovadoras? Vamos discutir como posso ajudar com seu projeto GIS
-                ou desenvolvimento web.
-              </p>
+        <div className="relative">
+          {/* Background Image Card */}
+          <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#1a1a1a] to-[#2a2a2a] border border-[#FF851B]/20 shadow-2xl">
+            {/* Background image */}
+            <div className="absolute inset-0">
+              <img
+                src="/src/assets/sp-unsplash.jpg"
+                alt="São Paulo cityscape"
+                className="w-full h-full object-cover opacity-50"
+              />
+              {/* Dark overlay for better text readability */}
+              <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-black/60 to-black/70"></div>
+            </div>
 
-              {/* Contact Methods */}
-              <div className="space-y-4">
-                <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-[#FF851B]/20 border border-[#FF851B]/30 flex items-center justify-center">
-                    <svg
-                      className="w-6 h-6 text-[#FF851B]"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <p className="text-white/60 text-sm uppercase tracking-wider">
-                      Email
-                    </p>
-                    <a
-                      href="mailto:rafael504@pm.me"
-                      className="text-[#FF851B] font-semibold hover:text-white transition-colors duration-300"
-                    >
-                      rafael504@pm.me
-                    </a>
+            {/* Content */}
+            <div className="relative z-10 p-8 md:p-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                {/* Contact Info */}
+                <div className="space-y-6">
+                  <div></div>
+
+                  {/* Contact Methods */}
+                  <div className="space-y-6">
+                    <div className="flex items-center space-x-4">
+                      <div className="w-14 h-14 bg-[#FF851B]/20 border border-[#FF851B]/40 flex items-center justify-center rounded-lg backdrop-blur-sm">
+                        <svg
+                          className="w-7 h-7 text-[#FF851B]"
+                          fill="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-white/70 text-sm uppercase tracking-wider font-medium">
+                          Email
+                        </p>
+                        <a
+                          href="mailto:rafael504@proton.me"
+                          className="text-[#FF851B] font-semibold text-lg hover:text-white transition-colors duration-300"
+                        >
+                          rafael504@proton.me
+                        </a>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center space-x-4">
+                      <div className="w-14 h-14 bg-[#FF851B]/20 border border-[#FF851B]/40 flex items-center justify-center rounded-lg backdrop-blur-sm">
+                        <svg
+                          className="w-7 h-7 text-[#FF851B]"
+                          fill="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                        </svg>
+                      </div>
+                      <div>
+                        <p className="text-white/70 text-sm uppercase tracking-wider font-medium">
+                          Disponibilidade
+                        </p>
+                        <p className="text-white font-semibold text-lg">
+                          Projetos Freelance
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-                <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-[#FF851B]/20 border border-[#FF851B]/30 flex items-center justify-center">
-                    <svg
-                      className="w-6 h-6 text-[#FF851B]"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
-                    </svg>
+                {/* Location Info */}
+                <div className="flex flex-col justify-center space-y-6">
+                  <div className="text-center md:text-right">
+                    <div className="inline-block bg-black/60 backdrop-blur-sm px-4 py-2 rounded-lg border border-[#FF851B]/30 mb-4">
+                      <span className="text-[#FF851B] text-sm font-mono uppercase tracking-wider">
+                        São Paulo, Brasil
+                      </span>
+                    </div>
+                    <div className="space-y-2">
+                      <p className="text-white/60 text-xs font-mono">
+                        -23.5505° -46.6333°
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <p className="text-white/60 text-sm uppercase tracking-wider">
-                      Disponibilidade
-                    </p>
-                    <p className="text-white font-semibold">
-                      Projetos Freelance
-                    </p>
-                  </div>
+
+                  {/* CTA Button */}
                 </div>
               </div>
             </div>
-          </div>
 
-          {/* Map Placeholder */}
-          <div className="relative">
-            <div className="map-placeholder h-96 w-full relative overflow-hidden">
-              {/* Map visualization placeholder */}
-              <div className="absolute inset-0 bg-gradient-to-br from-[#1a1a1a] to-[#2a2a2a] flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-6xl mb-4 opacity-30">🗺️</div>
-                  <p className="text-[#FF851B] font-mono uppercase tracking-wider text-sm">
-                    Interactive Map Coming Soon
-                  </p>
-                </div>
-              </div>
-
-              {/* Map grid overlay */}
-              <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/5 to-[#FF851B]/10"></div>
-
-              {/* Tech overlay */}
-              <div className="absolute top-4 left-4 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
-                <span className="text-[#FF851B] text-xs font-mono uppercase tracking-wider">
-                  GIS Solutions
-                </span>
-              </div>
-
-              {/* Coordinates display */}
-              <div className="absolute bottom-4 right-4 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
-                <span className="text-[#FF851B] text-xs font-mono">
-                  -23.5505° -46.6333°
-                </span>
-              </div>
-            </div>
-
-            {/* Floating elements */}
-            <div className="absolute -top-4 -right-4 w-8 h-8 bg-[#FF851B] transform rotate-45 opacity-60"></div>
-            <div className="absolute -bottom-4 -left-4 w-6 h-6 border border-[#FF851B] transform rotate-12 opacity-40"></div>
+            {/* Decorative elements */}
           </div>
         </div>
 
@@ -129,7 +123,7 @@ const Contact = () => {
               realidade
             </p>
             <a
-              href="mailto:rafael504@pm.me"
+              href="mailto:rafael504@proton.me"
               className="btn-primary inline-block px-8 py-3 text-lg font-bold uppercase tracking-wider hover:transform hover:scale-105 transition-all duration-300"
             >
               Enviar Mensagem

@@ -82,7 +82,7 @@ const Section = ({
                 <div className="modern-card p-8 relative">
                   <div className="space-y-0">
                     <p
-                      className="text-white text-lg leading-relaxed whitespace-pre-line font-light"
+                      className="text-white text-md leading-relaxed whitespace-pre-line font-light"
                       dangerouslySetInnerHTML={{ __html: content || "" }}
                     ></p>
 

@@ -10,6 +10,8 @@ const Hero = () => (
 
     <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-8">
       <div className="space-y-8">
+        {/* Welcome Message */}
+
         {/* Main Title with Angular Design */}
         <div className="relative">
           <h1 className="text-5xl leading-tight font-bold text-[#FF851B] uppercase md:text-6xl lg:text-7xl tracking-wider">
@@ -35,25 +37,79 @@ const Hero = () => (
               dados espaciais
             </span>
           </p>
-          <p className="mt-4 text-lg text-white/70 md:text-xl">
-            Desenvolvendo soluções tecnológicas para análise geoespacial e
-            sistemas de informação geográfica
-          </p>
         </div>
 
-        {/* Tech Stack Visualization */}
-        {/*         <div className="flex flex-wrap justify-center gap-4 mt-12">
-          {["React", "Node.js", "Python", "FastAPI", "Prisma", "PostGIS", "Leaflet", "MapBox", "OpenLayers"].map(
-            (tech, index) => (
-              <div
-                key={tech}
-                className="px-4 py-2 bg-black/50 border border-[#FF851B]/30 text-[#FF851B] font-mono text-sm uppercase tracking-wider glow-effect"
-              >
-                {tech}
-              </div>
-            )
-          )}
-        </div> */}
+        {/* Tech Stack */}
+        <div className="mt-12">
+          <div className="flex flex-wrap justify-center gap-4">
+            {/* TypeScript */}
+            <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
+              <img
+                src="/src/assets/tech/typescript.png"
+                alt="TypeScript"
+                className="w-6 h-6"
+              />
+              <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
+                TypeScript
+              </span>
+            </div>
+            {/* React */}
+            <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
+              <img
+                src="/src/assets/tech/react.png"
+                alt="React"
+                className="w-6 h-6"
+              />
+              <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
+                React
+              </span>
+            </div>
+            {/* Node.js */}
+            <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
+              <img
+                src="/src/assets/tech/node.png"
+                alt="Node.js"
+                className="w-6 h-6"
+              />
+              <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
+                Node.js
+              </span>
+            </div>{" "}
+            <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
+              <img
+                src="/src/assets/tech/next.png"
+                alt="Next.js"
+                className="w-6 h-6"
+              />
+              <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
+                Next.js
+              </span>
+            </div>
+            {/* Python */}
+            <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
+              <img
+                src="/src/assets/tech/python.png"
+                alt="Python"
+                className="w-6 h-6"
+              />
+              <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
+                Python
+              </span>
+            </div>
+            {/* PostgreSQL */}
+            <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
+              <img
+                src="/src/assets/tech/pg.png"
+                alt="PostgreSQL"
+                className="w-6 h-6"
+              />
+              <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
+                PostgreSQL
+              </span>
+            </div>
+            {/* Next.js */}
+          </div>
+        </div>
 
         {/* CTA Button */}
         <div className="mt-12">
