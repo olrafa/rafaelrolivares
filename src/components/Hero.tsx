@@ -6,7 +6,7 @@ import react from "../assets/tech/react.png";
 import typescript from "../assets/tech/typescript.png";
 
 const Hero = () => (
-  <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
     {/* Background Map Grid */}
     <div className="absolute inset-0 map-grid opacity-20"></div>
 

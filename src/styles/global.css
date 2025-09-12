@@ -41,6 +41,7 @@ body::before {
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* 80px - accounts for fixed header */
 }
 
 /* Modern scrollbar */
