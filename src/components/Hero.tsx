@@ -10,6 +10,8 @@ const Hero = () => (
 
     <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-8">
       <div className="space-y-8">
+        {/* Welcome Message */}
+
         {/* Main Title with Angular Design */}
         <div className="relative">
           <h1 className="text-5xl leading-tight font-bold text-[#FF851B] uppercase md:text-6xl lg:text-7xl tracking-wider">
@@ -35,10 +37,23 @@ const Hero = () => (
               dados espaciais
             </span>
           </p>
-          <p className="mt-4 text-lg text-white/70 md:text-xl">
-            Desenvolvo aplicações para análise geoespacial e
-            sistemas de informação geográfica
-          </p>
+        </div>
+
+        {/* Map Image Section */}
+        <div className="mt-12 max-w-4xl mx-auto">
+          <div className="relative overflow-hidden rounded-2xl border border-[#FF851B]/20 shadow-2xl">
+            <img
+              src="/src/assets/map-unsplash.jpg"
+              alt="Aerial city map"
+              className="w-full h-64 md:h-80 object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+            <div className="absolute bottom-4 left-4 bg-black/80 px-4 py-2 rounded-lg border border-[#FF851B]/30">
+              <span className="text-[#FF851B] text-sm font-mono uppercase tracking-wider">
+                Visualização de Dados Espaciais
+              </span>
+            </div>
+          </div>
         </div>
 
         {/* Tech Stack Visualization */}
