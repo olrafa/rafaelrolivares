@@ -4,11 +4,10 @@ const Footer = () => {
       <div className="w-full px-4 sm:px-8">
         <div className="text-center flex flex-col md:flex-row items-center justify-center md:items-end-safe gap-2">
           <p className="text-white/70 text-xs">
-            Desenvolvido com <span className="text-[#FF851B]">Astro</span> e{" "}
-            <span className="text-[#FF851B]">React</span>.
+            Desenvolvido com Astro e React.
           </p>
           <p className="text-white/50 text-xs">
-            Este site não utiliza cookies ou coleta dados pessoais
+            Este site não utiliza cookies ou coleta dados pessoais.
           </p>{" "}
           <p className="text-white/50 text-xs">
             Imagem:{" "}
