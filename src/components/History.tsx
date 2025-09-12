@@ -8,7 +8,7 @@ export type HistoryProps = {
 
 const History = ({ title, anchor }: HistoryProps) => {
   return (
-    <section className="relative py-20 md:py-24" id={anchor}>
+    <section className="relative py-8 md:py-8" id={anchor}>
       {/* Background pattern */}
       <div className="absolute inset-0 map-grid opacity-5"></div>
 

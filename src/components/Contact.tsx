@@ -2,7 +2,7 @@ import sp from "../assets/sp-unsplash.jpg"
 
 const Contact = () => {
   return (
-    <section className="relative py-20 md:py-24" id="contato">
+    <section className="relative py-8 md:py-8" id="contato">
       {/* Background pattern */}
       <div className="absolute inset-0 map-grid opacity-5"></div>
 
