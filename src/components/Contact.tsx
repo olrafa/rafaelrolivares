@@ -81,26 +81,23 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Map Placeholder */}
+          {/* Image Display */}
           <div className="relative">
-            <div className="map-placeholder h-96 w-full relative overflow-hidden">
-              {/* Map visualization placeholder */}
-              <div className="absolute inset-0 bg-gradient-to-br from-[#1a1a1a] to-[#2a2a2a] flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-6xl mb-4 opacity-30">🗺️</div>
-                  <p className="text-[#FF851B] font-mono uppercase tracking-wider text-sm">
-                    Interactive Map Coming Soon
-                  </p>
-                </div>
-              </div>
+            <div className="h-96 w-full relative overflow-hidden rounded-lg">
+              {/* Background image */}
+              <img
+                src="/src/assets/sp-unsplash.jpg"
+                alt="São Paulo cityscape"
+                className="absolute inset-0 w-full h-full object-cover"
+              />
 
-              {/* Map grid overlay */}
+              {/* Overlay gradient */}
               <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/5 to-[#FF851B]/10"></div>
 
               {/* Tech overlay */}
               <div className="absolute top-4 left-4 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
                 <span className="text-[#FF851B] text-xs font-mono uppercase tracking-wider">
-                  GIS Solutions
+                  São Paulo
                 </span>
               </div>
 
