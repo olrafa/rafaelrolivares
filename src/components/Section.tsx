@@ -69,9 +69,7 @@ const Section = ({
                     {/* <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/10 to-[#FF851B]/20"></div> */}
                   </div>
 
-                  {/* Floating elements */}
-                  <div className="absolute top-2 right-2 w-8 h-8 bg-[#FF851B] transform rotate-45 opacity-60"></div>
-                  <div className="absolute bottom-2 left-2 w-6 h-6 border border-[#FF851B] transform rotate-12 opacity-40"></div>
+                 
                 </div>
               </div>
 

@@ -31,7 +31,7 @@ const Hero = () => (
           </h1>
 
           {/* Tech accent line */}
-          <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-gradient-to-r from-transparent via-[#FF851B] to-transparent"></div>
+          <div className="absolute bottom-20 md:bottom-15 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-gradient-to-r from-transparent via-[#FF851B] to-transparent"></div>
         </div>
 
         {/* Subtitle with modern styling */}
