@@ -70,8 +70,8 @@ const Section = ({
                   </div>
 
                   {/* Floating elements */}
-                  <div className="absolute -top-4 -right-4 w-8 h-8 bg-[#FF851B] transform rotate-45 opacity-60"></div>
-                  <div className="absolute -bottom-4 -left-4 w-6 h-6 border border-[#FF851B] transform rotate-12 opacity-40"></div>
+                  <div className="absolute top-2 right-2 w-8 h-8 bg-[#FF851B] transform rotate-45 opacity-60"></div>
+                  <div className="absolute bottom-2 left-2 w-6 h-6 border border-[#FF851B] transform rotate-12 opacity-40"></div>
                 </div>
               </div>
 
@@ -106,7 +106,7 @@ const Section = ({
                             >
                               {tag}
                             </span>
-                          ),
+                          )
                         )}
                     </div>
                   </div>

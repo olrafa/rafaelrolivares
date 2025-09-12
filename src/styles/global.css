@@ -10,6 +10,11 @@ body {
   overflow-x: hidden;
 }
 
+/* Ensure all sections prevent horizontal overflow */
+section {
+  overflow-x: hidden;
+}
+
 .archivo {
   font-family: "Poppins", sans-serif;
   font-weight: 500;

@@ -95,7 +95,7 @@ export const HISTORY: Project[] = [
     ],
     location: "US",
     description:
-      "Criação e manutenção de portal e API de vagas e candidatos na área médica",
+      "Criação e manutenção de portal e API de vagas e candidatos da área médica",
   },
 
   {
