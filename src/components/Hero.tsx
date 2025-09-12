@@ -6,13 +6,13 @@ import react from "../assets/tech/react.png";
 import typescript from "../assets/tech/typescript.png";
 
 const Hero = () => (
-  <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
     {/* Background Map Grid */}
     <div className="absolute inset-0 map-grid opacity-20"></div>
 
     {/* Floating geometric elements */}
-    <div className="absolute top-20 left-10 w-32 h-32 border border-[#FF851B] opacity-20 transform rotate-45"></div>
-    <div className="absolute bottom-20 right-10 w-24 h-24 border border-[#FF851B] opacity-20 transform rotate-12"></div>
+    <div className="absolute top-20 left-4 w-32 h-32 border border-[#FF851B] opacity-20 transform rotate-45"></div>
+    <div className="absolute bottom-20 right-4 w-24 h-24 border border-[#FF851B] opacity-20 transform rotate-12"></div>
     <div className="absolute top-1/2 left-1/4 w-16 h-16 border border-[#FF851B] opacity-30 transform rotate-45"></div>
 
     <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-8">
@@ -31,7 +31,7 @@ const Hero = () => (
           </h1>
 
           {/* Tech accent line */}
-          <div className="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-gradient-to-r from-transparent via-[#FF851B] to-transparent"></div>
+          <div className="absolute bottom-20 md:bottom-15 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-gradient-to-r from-transparent via-[#FF851B] to-transparent"></div>
         </div>
 
         {/* Subtitle with modern styling */}
