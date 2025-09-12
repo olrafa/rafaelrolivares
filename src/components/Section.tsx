@@ -1,4 +1,5 @@
 import Contact from "./Contact";
+import History from "./History";
 
 export type SectionProps = {
   title: string;
@@ -18,6 +19,9 @@ const Section = ({
   index = 0,
   type,
 }: SectionProps) => {
+  if (type === "history") {
+    return <History title={title} anchor={anchor}/>;
+  }
   if (type === "contact") {
     return <Contact />;
   }
@@ -93,7 +97,7 @@ const Section = ({
                             {tag}
                           </span>
                         ))} */}
-                      {title === "Experiência" &&
+                      {title === "Histórico" &&
                         ["PostGIS", "Leaflet", "MapBox", "Node.js"].map(
                           (tag) => (
                             <span

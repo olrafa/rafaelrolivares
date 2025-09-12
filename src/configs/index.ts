@@ -11,10 +11,11 @@ const PLANNING = {
 Já estive dos dois lados do balcão, por isso compreendo a importância de entregas com qualidade e dentro dos prazos. Se você procura um desenvolvedor confiável, que une expertise em desenvolvimento web moderno e conhecimento em geotecnologias, entre em contato para descobrirmos como posso ajudar no seu projeto.`,
 };
 
-const CAROL = {
-  title: "Experiência",
-  menu: "Experiência",
-  anchor: "experiencia",
+const HISTORY = {
+  title: "Histórico",
+  menu: "Histórico",
+  anchor: "histórico",
+  type: "history",
 
   content: `Desenvolvimento Full-Stack: Especializado em criar aplicações web completas, desde o front-end com React e TypeScript até o back-end com Node.js e Python. Experiência em bancos de dados relacionais e NoSQL.
 
@@ -33,5 +34,5 @@ const CONTACT = {
 
 // Function to create sections with Google Sheets content
 export const getSections = (): SectionProps[] => {
-  return [PLANNING, CAROL, CONTACT];
+  return [PLANNING, HISTORY, CONTACT];
 };
