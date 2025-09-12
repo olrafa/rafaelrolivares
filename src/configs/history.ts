@@ -1,15 +1,19 @@
-import upsight from "../assets/upsight.png";
-import tetratech from "../assets/tetra_tech_logo.jpg";
+import upsight from "../assets/upsight_1.png";
+import tetratech from "../assets/tetra.png";
 import pickle from "../assets/jobswithpickle_logo.jpeg";
-import cazulLogo from "../assets/cazul_logo.jpeg";
-import oceanPactLogo from "../assets/oceanpact_logo.jpeg";
-import deliverect from "../assets/deliverecthq_logo.jpeg";
-import stantec from "../assets/stantec_logo.jpeg";
-import eur from "../assets/erasmus_university_rotterdam_logo.jpeg";
-import here from "../assets/here_logo.jpeg";
+import cazulLogo from "../assets/cazul.png";
+import oceanPactLogo from "../assets/oceanpact.png";
+import deliverect from "../assets/deliverect.png";
+import stantec from "../assets/stantec.png";
+import eur from "../assets/eur.png";
+import here from "../assets/here.png";
 import usp from "../assets/uspoficial_logo.jpeg";
 import codaisseur from "../assets/development_bootcamp_logo.jpeg";
-import portoCentral from "../assets/porto_central.jpeg";
+import portoCentral from "../assets/portocentral.png";
+import portoSantos from "../assets/portosantos.png";
+import guardioes from "../assets/guardioes2.jpg";
+import portoAcu from "../assets/portoacu.png";
+import petrobras from "../assets/petrobras.png";
 
 type Project = {
   company: string;
@@ -38,6 +42,7 @@ export const HISTORY: Project[] = [
     img: upsight.src,
     stack: ["Node", "ExpressJS", "Prisma", "Supabase", "PostgreSQL", "PostGIS"],
     location: "Remote",
+    description: "Criação de banco de dados e API",
   },
   {
     years: "2025",
@@ -48,7 +53,7 @@ export const HISTORY: Project[] = [
     img: tetratech.src,
     stack: ["React", "Python", "FastAPI", "Mapbox", "PostgreSQL"],
     location: "BR",
-    description: "Portal de gestão de dragagem",
+    description: "Criação de portal de gestão de dragagem",
     contractor: {
       name: "Porto Central",
       link: "https://www.portocentral.com.br/",
@@ -64,6 +69,12 @@ export const HISTORY: Project[] = [
     img: tetratech.src,
     stack: ["React", "Python", "FastAPI", "Mapbox", "PostgreSQL"],
     location: "BR",
+    contractor: {
+      name: "Porto de Santos",
+      link: "https://www.portodesantos.com.br/",
+      img: portoSantos.src,
+    },
+    description: "Criação de portal de monitoramento de dragas",
   },
 
   {
@@ -101,6 +112,13 @@ export const HISTORY: Project[] = [
       "OpenLayers",
     ],
     location: "BR",
+    description:
+      "Criação, lançamento e manutentção completa de plataforma de divulgação de pesquisa sobre carbono azul nos manguezais brasileiros",
+    contractor: {
+      name: "Guardiões do Mar",
+      link: "https://guardioesdomar.org.br/",
+      img: guardioes.src,
+    },
   },
   {
     years: "2023",
@@ -111,6 +129,12 @@ export const HISTORY: Project[] = [
     role: "Frontend",
     stack: ["React", "NextJS"],
     location: "BR",
+    contractor: {
+      name: "Porto do Açu",
+      link: "https://portodoacu.com.br/",
+      img: portoAcu.src,
+    },
+    description: "Atualização de portal de monitoramento oceanográfico",
   },
   {
     years: "2023",
@@ -121,6 +145,12 @@ export const HISTORY: Project[] = [
     img: tetratech.src,
     stack: ["React", "Python", "FastAPI", "Mapbox", "PostgreSQL"],
     location: "BR",
+    contractor: {
+      name: "Petrobras",
+      link: "https://petrobras.com.br/",
+      img: petrobras.src
+    },
+    description: "Expansão de portal de previsão meteoceanográfica"
   },
   {
     years: "2021-2022",

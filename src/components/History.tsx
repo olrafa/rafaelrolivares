@@ -71,23 +71,27 @@ const History = ({ title, anchor }: HistoryProps) => {
                 {/* Content card */}
                 <div className="ml-14">
                   <div className="modern-card p-4 relative group hover:scale-102 transition-transform duration-300">
-                    {/* Header row with logo, company, years, and type */}
-                    <div className="flex items-start gap-3 mb-2">
-                      {/* Company logo */}
-                      {project.img && (
-                        <img
-                          src={project.img}
-                          alt={`${project.company} logo`}
-                          className="h-8 w-8 object-contain opacity-80 flex-shrink-0 mt-1"
-                        />
-                      )}
-                      {project.contractor?.img && (
-                        <img
-                          src={project.contractor.img}
-                          alt={`${project.contractor.name} logo`}
-                          className="h-8 w-8 object-contain opacity-80 flex-shrink-0 mt-1"
-                        />
-                      )}
+                    {/* Header row with logos, company, years, and type */}
+                    <div className="flex items-start gap-3 mb-3">
+                      {/* Logos container */}
+                      <div className="flex items-center gap-2 flex-shrink-0">
+                        {/* Company logo */}
+                        {project.img && (
+                          <img
+                            src={project.img}
+                            alt={`${project.company} logo`}
+                            className="h-8 w-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                          />
+                        )}
+                        {/* Contractor logo */}
+                        {project.contractor?.img && (
+                          <img
+                            src={project.contractor.img}
+                            alt={`${project.contractor.name} logo`}
+                            className="h-8 w-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                          />
+                        )}
+                      </div>
 
                       {/* Company info */}
                       <div className="flex-1 min-w-0">
@@ -95,7 +99,7 @@ const History = ({ title, anchor }: HistoryProps) => {
                           <div className="flex items-center gap-2">
                             {/* Company name or Company/Client */}
                             {project.contractor ? (
-                              <div className="flex items-center gap-1">
+                              <div className="flex items-center gap-2">
                                 <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
                                   <a
                                     href={project.link}
@@ -106,8 +110,7 @@ const History = ({ title, anchor }: HistoryProps) => {
                                     {project.company}
                                   </a>
                                 </h3>
-                                <span className="text-gray-500">/</span>
-
+                                <span className="text-gray-400 text-sm">/</span>
                                 <a
                                   href={project.contractor.link}
                                   target="_blank"
@@ -149,7 +152,7 @@ const History = ({ title, anchor }: HistoryProps) => {
                         </div>
 
                         {/* Role */}
-                        <p className="text-[#FF851B] font-medium text-sm mt-1">
+                        <p className="text-[#FF851B] font-medium text-sm mt-2">
                           {project.role}
                         </p>
 
