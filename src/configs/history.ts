@@ -25,7 +25,7 @@ export const HISTORY: Project[] = [
     years: "2024-2025",
     company: "Pickle",
     link: "https://www.withpickle.com/",
-    type: "Contract",
+    type: "Tempo integral",
     role: "Full-Stack",
     img: undefined,
     stack: ["React", "NextJS", "Supabase", "PostgreSQL", "Python", "FastAPI"],
