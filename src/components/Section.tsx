@@ -77,13 +77,14 @@ const Section = ({
               >
                 <div className="modern-card p-8 relative">
                   <div className="space-y-0">
-                    <p className="text-white text-lg leading-relaxed whitespace-pre-line font-light">
-                      {content}
-                    </p>
+                    <p
+                      className="text-white text-lg leading-relaxed whitespace-pre-line font-light"
+                      dangerouslySetInnerHTML={{ __html: content || "" }}
+                    ></p>
 
                     {/* Tech tags */}
                     <div className="flex flex-wrap gap-2 pt-4">
-                   {/*    {title === "Sobre Mim" &&
+                      {/*    {title === "Sobre Mim" &&
                         ["Full-Stack", "GIS", "React", "Python"].map((tag) => (
                           <span
                             key={tag}
@@ -113,9 +114,10 @@ const Section = ({
             <div className="max-w-4xl mx-auto">
               <div className="modern-card p-8 relative">
                 <div className="space-y-6">
-                  <p className="text-white text-lg leading-relaxed whitespace-pre-line font-light">
-                    {content}
-                  </p>
+                  <p
+                    className="text-white text-lg leading-relaxed whitespace-pre-line font-light"
+                    dangerouslySetInnerHTML={{ __html: content || "" }}
+                  ></p>
 
                   {/* Tech tags */}
                   <div className="flex flex-wrap gap-2 pt-4">

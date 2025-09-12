@@ -6,11 +6,9 @@ const PLANNING = {
   menu: "Sobre Mim",
   anchor: "sobre-mim",
   imageSrc: foto.src,
-  content: `Ajudo empresas e projetos a construir produtos. Trago experiência internacional como desenvolvedor full‑stack no universo JavaScript/TypeScript (principalmente React e Node) e Python, e com ferramentas, processos e bancos de dados GIS, como PostgreSQL/PostGIS.
+  content: `Sou geógrafo e desenvolvedor com experiência internacional em multinacionais, startups e projetos <i>ad-hoc</i>. Sou especialista em dados espaciais e aplicações Full-Stack com TypeScript, React, Node, Python e PostgreSQL/PostGIS.
 
-Com ampla vivência em cargos de liderança, compreendo a importância de entregar qualidade dentro dos prazos estabelecidos. Sou focado em boas práticas de código, arquitetura escalável e na integração eficiente de dados espaciais.
-
-Se você procura um desenvolvedor confiável, que une expertise em desenvolvimento web moderno e conhecimento em geotecnologias, vamos conversar e descobrir como posso contribuir para o sucesso do seu projeto!`,
+Já estive dos dois lados do balcão, por isso compreendo a importância de entregas com qualidade e dentro dos prazos. Se você procura um desenvolvedor confiável, que une expertise em desenvolvimento web moderno e conhecimento em geotecnologias, entre em contato para descobrirmos como posso ajudar no seu projeto.`,
 };
 
 const CAROL = {
