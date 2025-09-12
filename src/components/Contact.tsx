@@ -50,10 +50,10 @@ const Contact = () => {
                       Email
                     </p>
                     <a
-                      href="mailto:rafael@rafaelolivares.com.br"
+                      href="mailto:rafael504@pm.me"
                       className="text-[#FF851B] font-semibold hover:text-white transition-colors duration-300"
                     >
-                      rafael@rafaelolivares.com.br
+                      rafael504@pm.me
                     </a>
                   </div>
                 </div>
@@ -119,7 +119,7 @@ const Contact = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="mt-16 text-center">
+        {/*  <div className="mt-16 text-center">
           <div className="modern-card p-8 max-w-2xl mx-auto">
             <h3 className="text-2xl font-bold text-[#FF851B] mb-4 uppercase tracking-wider">
               Pronto para Começar?
@@ -129,13 +129,13 @@ const Contact = () => {
               realidade
             </p>
             <a
-              href="mailto:rafael@rafaelolivares.com.br"
+              href="mailto:rafael504@pm.me"
               className="btn-primary inline-block px-8 py-3 text-lg font-bold uppercase tracking-wider hover:transform hover:scale-105 transition-all duration-300"
             >
               Enviar Mensagem
             </a>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

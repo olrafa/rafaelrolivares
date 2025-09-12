@@ -21,13 +21,13 @@ const Header = ({ sections }: HeaderProps) => {
           <div className="flex items-center">
             <a href="/" className="group">
               <div className="flex items-center space-x-3">
-                <img src={icon.src} width={30} height={30}/>
+                <img src={icon.src} width={30} height={30} />
                 <div className="hidden sm:block">
                   <span className="text-[#FF851B] font-bold text-lg">
                     RAFAEL OLIVARES
                   </span>
                   <div className="text-xs text-white/70 uppercase tracking-wider">
-                    GIS DEVELOPER
+                    Desenvolvedor Full-Stack & GIS
                   </div>
                 </div>
               </div>
@@ -36,7 +36,7 @@ const Header = ({ sections }: HeaderProps) => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
-            {/* {sections.map(({ menu, anchor }) => (
+            {sections.map(({ menu, anchor }) => (
               <a
                 href={`#${anchor}`}
                 onClick={handleClick}
@@ -46,7 +46,7 @@ const Header = ({ sections }: HeaderProps) => {
                 {menu}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-[#FF851B] to-[#ff9a3d] transition-all duration-300 group-hover:w-full"></span>
               </a>
-            ))} */}
+            ))}
           </nav>
 
           {/* Social Links */}
@@ -87,11 +87,11 @@ const Header = ({ sections }: HeaderProps) => {
 
         {/* Mobile Menu */}
         <div
-          className={`md:hidden mt-4 pb-4 border-t border-[#FF851B]/20 transition-all duration-300 ${
+          className={`md:hidden mt-4 pb-4 border-t border-[#FF851B]/20 bg-black/95 backdrop-blur-md transition-all duration-300 ${
             open ? "opacity-100 max-h-96" : "opacity-0 max-h-0 overflow-hidden"
           }`}
         >
-          <nav className="flex flex-col space-y-4 pt-4">
+          <nav className="flex flex-col space-y-4 pt-4 px-4">
             {sections.map(({ menu, anchor }) => (
               <a
                 href={`#${anchor}`}

@@ -1,4 +1,5 @@
 import Contact from "./Contact";
+import History from "./History";
 
 export type SectionProps = {
   title: string;
@@ -18,6 +19,9 @@ const Section = ({
   index = 0,
   type,
 }: SectionProps) => {
+  if (type === "history") {
+    return <History title={title} anchor={anchor} />;
+  }
   if (type === "contact") {
     return <Contact />;
   }
@@ -53,24 +57,16 @@ const Section = ({
                 className={`order-${index % 2 === 0 ? "1" : "2"} lg:order-${index % 2 === 0 ? "1" : "2"}`}
               >
                 <div className="relative group">
-                  <div className="map-placeholder h-80 w-full relative overflow-hidden">
+                  <div className="map-placeholder h-100 w-full relative overflow-hidden">
                     <img
                       src={imageSrc}
                       alt={title}
-                      className="absolute inset-0 w-full h-full object-cover opacity-80"
+                      className="absolute inset-0 w-full h-full object-cover object-top opacity-80"
                     />
                     <div className="absolute inset-0 bg-gradient-to-br from-black/20 to-transparent"></div>
 
                     {/* Map overlay effect */}
                     {/* <div className="absolute inset-0 bg-gradient-to-br from-transparent via-[#FF851B]/10 to-[#FF851B]/20"></div> */}
-
-                    {/* Tech overlay */}
-                    <div className="absolute bottom-2 right-2 bg-black/80 px-3 py-1 border border-[#FF851B]/30">
-                      <span className="text-[#FF851B] text-xs font-mono tracking-wider">
-                      <a href="https://unsplash.com/@glenncarstenspeters?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Glenn Carstens-Peters</a> - <a href="https://unsplash.com/photos/person-writing-on-white-paper-ZWD3Dx6aUJg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
-      
-                      </span>
-                    </div>
                   </div>
 
                   {/* Floating elements */}
@@ -84,14 +80,15 @@ const Section = ({
                 className={`order-${index % 2 === 0 ? "2" : "1"} lg:order-${index % 2 === 0 ? "2" : "1"}`}
               >
                 <div className="modern-card p-8 relative">
-                  <div className="space-y-6">
-                    <p className="text-white text-lg leading-relaxed font-light">
-                      {content}
-                    </p>
+                  <div className="space-y-0">
+                    <p
+                      className="text-white text-lg leading-relaxed whitespace-pre-line font-light"
+                      dangerouslySetInnerHTML={{ __html: content || "" }}
+                    ></p>
 
                     {/* Tech tags */}
                     <div className="flex flex-wrap gap-2 pt-4">
-                      {title === "Sobre Mim" &&
+                      {/*    {title === "Sobre Mim" &&
                         ["Full-Stack", "GIS", "React", "Python"].map((tag) => (
                           <span
                             key={tag}
@@ -99,8 +96,8 @@ const Section = ({
                           >
                             {tag}
                           </span>
-                        ))}
-                      {title === "Experiência" &&
+                        ))} */}
+                      {title === "Histórico" &&
                         ["PostGIS", "Leaflet", "MapBox", "Node.js"].map(
                           (tag) => (
                             <span
@@ -109,7 +106,7 @@ const Section = ({
                             >
                               {tag}
                             </span>
-                          )
+                          ),
                         )}
                     </div>
                   </div>
@@ -121,9 +118,10 @@ const Section = ({
             <div className="max-w-4xl mx-auto">
               <div className="modern-card p-8 relative">
                 <div className="space-y-6">
-                  <p className="text-white text-lg leading-relaxed font-light">
-                    {content}
-                  </p>
+                  <p
+                    className="text-white text-lg leading-relaxed whitespace-pre-line font-light"
+                    dangerouslySetInnerHTML={{ __html: content || "" }}
+                  ></p>
 
                   {/* Tech tags */}
                   <div className="flex flex-wrap gap-2 pt-4">

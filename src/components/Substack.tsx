@@ -24,7 +24,7 @@ type SubstackFeed = {
 
 const parser = new Parser();
 const feed: SubstackFeed = await parser.parseURL(
-  "https://annanewton.substack.com/feed"
+  "https://annanewton.substack.com/feed",
 );
 
 const Substack = () => {

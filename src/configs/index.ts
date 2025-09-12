@@ -1,20 +1,21 @@
 import type { SectionProps } from "../components/Section";
-import foto from "../assets/map-unsplash.jpg";
+import foto from "../assets/DSC02228.jpg";
 
 const PLANNING = {
   title: "Sobre Mim",
   menu: "Sobre Mim",
   anchor: "sobre-mim",
   imageSrc: foto.src,
-  content: `Sou Rafael Olivares, desenvolvedor Full-Stack com especialização em GIS e dados espaciais. Minha paixão é criar soluções tecnológicas inovadoras que transformam dados geoespaciais em insights valiosos para empresas e organizações.
+  content: `Sou geógrafo e desenvolvedor com experiência internacional em multinacionais, startups e projetos <i>ad-hoc</i>. Sou especialista em dados espaciais e aplicações Full-Stack com TypeScript, React, Node, Python e PostgreSQL/PostGIS.
 
-Com experiência em desenvolvimento web moderno, trabalho com tecnologias como React, Node.js, Python e bancos de dados espaciais. Minha expertise em GIS me permite desenvolver aplicações de mapeamento, análise geoespacial e sistemas de informação geográfica personalizados.`,
+Já estive dos dois lados do balcão, por isso compreendo a importância de entregas com qualidade e dentro dos prazos. Se você procura um desenvolvedor confiável, que une expertise em desenvolvimento web moderno e conhecimento em geotecnologias, entre em contato para descobrirmos como posso ajudar no seu projeto.`,
 };
 
-const CAROL = {
-  title: "Experiência",
-  menu: "Experiência",
-  anchor: "experiencia",
+const HISTORY = {
+  title: "Histórico",
+  menu: "Histórico",
+  anchor: "histórico",
+  type: "history",
 
   content: `Desenvolvimento Full-Stack: Especializado em criar aplicações web completas, desde o front-end com React e TypeScript até o back-end com Node.js e Python. Experiência em bancos de dados relacionais e NoSQL.
 
@@ -33,5 +34,5 @@ const CONTACT = {
 
 // Function to create sections with Google Sheets content
 export const getSections = (): SectionProps[] => {
-  return [PLANNING, CAROL, CONTACT];
+  return [PLANNING, HISTORY, CONTACT];
 };
