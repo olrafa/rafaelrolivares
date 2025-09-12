@@ -42,23 +42,21 @@ const History = ({ title, anchor }: HistoryProps) => {
         </div>
 
         {/* Timeline */}
-        <div className="relative">
+        <div className="relative max-w-4xl mx-auto">
           {/* Timeline line */}
-          <div className="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-[#FF851B]/30 via-[#FF851B]/20 to-[#FF851B]/30"></div>
+          <div className="absolute left-8 top-0 w-1 h-full bg-gradient-to-b from-[#FF851B]/30 via-[#FF851B]/20 to-[#FF851B]/30"></div>
 
-          <div className="space-y-12">
+          <div className="space-y-8">
             {HISTORY.map((project, index) => (
               <div
                 key={`${project.company}-${project.years}`}
-                className={`relative flex items-center ${
-                  index % 2 === 0 ? "flex-row" : "flex-row-reverse"
-                }`}
+                className="relative"
               >
                 {/* Timeline dot */}
-                <div className="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-[#FF851B] rounded-full border-4 border-black z-10"></div>
+                <div className="absolute left-6 w-4 h-4 bg-[#FF851B] rounded-full border-4 border-black z-10"></div>
 
                 {/* Content card */}
-                <div className={`w-5/12 ${index % 2 === 0 ? "pr-8" : "pl-8"}`}>
+                <div className="ml-16">
                   <div className="modern-card p-6 relative group hover:scale-105 transition-transform duration-300">
                     {/* Company logo placeholder */}
                     {project.img && (
@@ -72,7 +70,7 @@ const History = ({ title, anchor }: HistoryProps) => {
                     )}
 
                     {/* Company and years */}
-                    <div className="flex items-center justify-between mb-3">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-3 gap-2">
                       <h3 className="text-xl font-bold text-white group-hover:text-[#FF851B] transition-colors">
                         <a
                           href={project.link}
