@@ -1,3 +1,10 @@
+import next from "../assets/tech/next.png";
+import node from "../assets/tech/node.png";
+import pg from "../assets/tech/pg.png";
+import python from "../assets/tech/python.png";
+import react from "../assets/tech/react.png";
+import typescript from "../assets/tech/typescript.png";
+
 const Hero = () => (
   <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
     {/* Background Map Grid */}
@@ -44,70 +51,46 @@ const Hero = () => (
           <div className="flex flex-wrap justify-center gap-4">
             {/* TypeScript */}
             <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
-              <img
-                src="/src/assets/tech/typescript.png"
-                alt="TypeScript"
-                className="w-6 h-6"
-              />
+              <img src={typescript.src} alt="TypeScript" className="w-6 h-6" />
               <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
                 TypeScript
               </span>
             </div>
             {/* React */}
             <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
-              <img
-                src="/src/assets/tech/react.png"
-                alt="React"
-                className="w-6 h-6"
-              />
+              <img src={react.src} alt="React" className="w-6 h-6" />
               <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
                 React
               </span>
             </div>
             {/* Node.js */}
             <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
-              <img
-                src="/src/assets/tech/node.png"
-                alt="Node.js"
-                className="w-6 h-6"
-              />
+              <img src={node.src} alt="Node.js" className="w-6 h-6" />
               <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
                 Node.js
               </span>
-            </div>{" "}
+            </div>
+            {/* Next.js */}
             <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
-              <img
-                src="/src/assets/tech/next.png"
-                alt="Next.js"
-                className="w-6 h-6"
-              />
+              <img src={next.src} alt="Next.js" className="w-6 h-6" />
               <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
                 Next.js
               </span>
             </div>
             {/* Python */}
             <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
-              <img
-                src="/src/assets/tech/python.png"
-                alt="Python"
-                className="w-6 h-6"
-              />
+              <img src={python.src} alt="Python" className="w-6 h-6" />
               <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
                 Python
               </span>
             </div>
             {/* PostgreSQL */}
             <div className="flex items-center space-x-2 bg-black/50 border border-[#FF851B]/30 px-4 py-2 rounded-lg backdrop-blur-sm">
-              <img
-                src="/src/assets/tech/pg.png"
-                alt="PostgreSQL"
-                className="w-6 h-6"
-              />
+              <img src={pg.src} alt="PostgreSQL" className="w-6 h-6" />
               <span className="text-[#FF851B] font-mono text-sm uppercase tracking-wider">
                 PostgreSQL
               </span>
             </div>
-            {/* Next.js */}
           </div>
         </div>
 
@@ -120,13 +103,6 @@ const Hero = () => (
             Entre em Contato
           </a>
         </div>
-
-        {/* Scroll indicator */}
-        {/*         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-          <div className="w-6 h-10 border-2 border-[#FF851B] rounded-full flex justify-center">
-            <div className="w-1 h-3 bg-[#FF851B] rounded-full mt-2 animate-pulse"></div>
-          </div>
-        </div> */}
       </div>
     </div>
   </section>
