@@ -94,6 +94,7 @@ export const HISTORY: Project[] = [
       "FastAPI",
     ],
     location: "US",
+    description: "Criação e manutenção de portal e API de vagas e candidatos na área médica"
   },
 
   {
@@ -113,7 +114,7 @@ export const HISTORY: Project[] = [
     ],
     location: "BR",
     description:
-      "Criação, lançamento e manutentção completa de plataforma de divulgação de pesquisa sobre carbono azul nos manguezais brasileiros",
+      "Criação end-to-end de plataforma de divulgação de pesquisa sobre carbono azul nos manguezais brasileiros",
     contractor: {
       name: "Guardiões do Mar",
       link: "https://guardioesdomar.org.br/",
@@ -161,6 +162,7 @@ export const HISTORY: Project[] = [
     img: deliverect.src,
     stack: ["React", "Node", "MongoDB"],
     location: "NL",
+    description: "Dispatch - serviço de terceirização de entregas"
   },
   {
     years: "2019-2021",
@@ -171,6 +173,7 @@ export const HISTORY: Project[] = [
     img: stantec.src,
     stack: ["React", "Node", "PostgreSQL", "PostGIS", "ArcGIS"],
     location: "NL",
+    description: "Manutenção da plataforma Bodemrisicokaart - mapa de risco do solo"
   },
   {
     years: "2019",
@@ -181,6 +184,7 @@ export const HISTORY: Project[] = [
     role: "Full-Stack development bootcamp",
     stack: ["React", "Node", "ExpressJS", "PostgreSQL"],
     location: "NL",
+    description: "Iniciação de 11 semanas em JavaScript e React"
   },
   {
     years: "2017-2018",
@@ -191,6 +195,7 @@ export const HISTORY: Project[] = [
     role: "Mestrado - Sociologia Urbana",
     stack: ["QGIS", "Tableau"],
     location: "NL",
+    description: "Estudos sobre smart cities e desigualdades urbanas"
   },
   {
     years: "2007-2017",
@@ -201,6 +206,7 @@ export const HISTORY: Project[] = [
     role: "Analista, Líder de equipe, Líder de projeto",
     stack: ["ArcGIS", "QGIS", "Tableau", "PostgreSQL"],
     location: "BR",
+    description: "Expansão e manutenção de cobertura de dados para a América do Sul"
   },
   {
     years: "2002-2006",
