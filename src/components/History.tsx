@@ -10,7 +10,7 @@ const History = ({ title, anchor }: HistoryProps) => {
     switch (type) {
       case "Tempo integral":
         return "bg-blue-500/20 border-blue-500/30 text-blue-400";
-      case "Freelance":
+      case "Projeto":
         return "bg-green-500/20 border-green-500/30 text-green-400";
       case "Contrato":
         return "bg-purple-500/20 border-purple-500/30 text-purple-400";
@@ -18,6 +18,19 @@ const History = ({ title, anchor }: HistoryProps) => {
         return "bg-yellow-500/20 border-yellow-500/30 text-yellow-400";
       default:
         return "bg-[#FF851B]/20 border-[#FF851B]/30 text-[#FF851B]";
+    }
+  };
+
+  const getLocationIcon = (location: string) => {
+    switch (location) {
+      case "BR":
+        return "🇧🇷";
+      case "NL":
+        return "🇳🇱";
+      case "Remote":
+        return "🌍";
+      default:
+        return "📍";
     }
   };
 
@@ -86,6 +99,7 @@ const History = ({ title, anchor }: HistoryProps) => {
                             <span className="text-xs text-gray-400 font-mono">
                               {project.years}
                             </span>
+
                             {project.type && (
                               <span
                                 className={`px-2 py-0.5 text-xs font-mono uppercase tracking-wider border ${getTypeColor(project.type)}`}
@@ -93,6 +107,9 @@ const History = ({ title, anchor }: HistoryProps) => {
                                 {project.type}
                               </span>
                             )}
+                            <span className="text-sm">
+                              {getLocationIcon(project.location)}
+                            </span>
                           </div>
                         </div>
 
