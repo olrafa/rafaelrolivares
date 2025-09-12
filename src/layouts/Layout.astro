@@ -4,6 +4,8 @@ import RafaelImage from '../assets/map-unsplash.jpg'
 
 const site = 'https://rafaelrolivares.vercel.app';
 const ogImage = `${site}${RafaelImage.src}`;
+const description = "Desenvolvedor Full-Stack especializado em GIS, dados espaciais e aplicações de mapeamento."
+const title = "Rafael Olivares | Desenvolvedor Full‑Stack & GIS"
 ---
 
 <!doctype html>
@@ -14,8 +16,8 @@ const ogImage = `${site}${RafaelImage.src}`;
 		
 		<!-- Primary Meta Tags -->
 		<title>Rafael Olivares | Desenvolvedor Full‑Stack & GIS</title>
-		<meta name="title" content="Rafael Olivares | Desenvolvedor Full‑Stack & GIS" />
-		<meta name="description" content="Desenvolvedor Full-Stack especializado em GIS e dados espaciais. Soluções tecnológicas inovadoras para análise geoespacial, desenvolvimento web e aplicações de mapeamento." />
+		<meta name="title" content={title} />
+		<meta name="description" content={description} />
 		<meta name="keywords" content="desenvolvedor full-stack, GIS, dados espaciais, desenvolvimento web, análise geoespacial, mapeamento, Rafael Olivares, software development, geospatial" />
 		<meta name="author" content="Rafael Olivares" />
 		<meta name="robots" content="index, follow" />
@@ -24,8 +26,8 @@ const ogImage = `${site}${RafaelImage.src}`;
 		<!-- Open Graph / Facebook -->
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content="https://rafaelolivares.com.br/" />
-		<meta property="og:title" content="Rafael Olivares | Desenvolvedor Full‑Stack & GIS" />
-		<meta property="og:description" content="Desenvolvedor Full-Stack especializado em GIS e dados espaciais. Soluções tecnológicas inovadoras para análise geoespacial e desenvolvimento web." />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
 		<meta property="og:image" content={ogImage} />
 		<meta property="og:site_name" content="Rafael Olivares" />
 		<meta property="og:locale" content="pt_BR" />
@@ -33,8 +35,8 @@ const ogImage = `${site}${RafaelImage.src}`;
 		<!-- Twitter -->
 		<meta property="twitter:card" content="summary_large_image" />
 		<meta property="twitter:url" content="https://rafaelolivares.com.br/" />
-		<meta property="twitter:title" content="Rafael Olivares | Desenvolvedor Full‑Stack & GIS" />
-		<meta property="twitter:description" content="Desenvolvedor Full-Stack especializado em GIS e dados espaciais. Soluções tecnológicas inovadoras para análise geoespacial e desenvolvimento web." />
+		<meta property="twitter:title" content={title} />
+		<meta property="twitter:description" content={description} />
 		<meta property="twitter:image" content={ogImage} />
 		
 		<!-- Favicon -->
