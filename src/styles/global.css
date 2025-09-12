@@ -177,8 +177,8 @@ button:focus-visible {
 .modern-card {
   background: linear-gradient(
     135deg,
-    rgba(26, 26, 26, 0.8) 0%,
-    rgba(15, 15, 15, 0.9) 100%
+    rgba(40, 40, 40, 0.8) 0%,
+    rgba(30, 30, 30, 0.9) 100%
   );
   border: 1px solid rgba(255, 133, 27, 0.2);
   backdrop-filter: blur(10px);
