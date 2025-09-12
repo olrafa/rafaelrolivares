@@ -15,7 +15,7 @@ import guardioes from "../assets/guardioes2.jpg";
 import portoAcu from "../assets/portoacu.png";
 import petrobras from "../assets/petrobras.png";
 
-type Project = {
+export type Project = {
   company: string;
   link: string;
   type?: string;
@@ -41,7 +41,7 @@ export const HISTORY: Project[] = [
     role: "Backend",
     img: upsight.src,
     stack: ["Node", "ExpressJS", "Prisma", "Supabase", "PostgreSQL", "PostGIS"],
-    location: "Remote",
+    location: "NL",
     description: "Criação de banco de dados e API",
   },
   {
@@ -93,7 +93,7 @@ export const HISTORY: Project[] = [
       "Python",
       "FastAPI",
     ],
-    location: "Remote",
+    location: "US",
   },
 
   {
