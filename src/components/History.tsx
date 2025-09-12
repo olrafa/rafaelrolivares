@@ -81,20 +81,55 @@ const History = ({ title, anchor }: HistoryProps) => {
                           className="h-8 w-8 object-contain opacity-80 flex-shrink-0 mt-1"
                         />
                       )}
+                      {project.contractor?.img && (
+                        <img
+                          src={project.contractor.img}
+                          alt={`${project.contractor.name} logo`}
+                          className="h-8 w-8 object-contain opacity-80 flex-shrink-0 mt-1"
+                        />
+                      )}
 
                       {/* Company info */}
                       <div className="flex-1 min-w-0">
                         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-                          <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors truncate">
-                            <a
-                              href={project.link}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="hover:underline"
-                            >
-                              {project.company}
-                            </a>
-                          </h3>
+                          <div className="flex items-center gap-2">
+                            {/* Company name or Company/Client */}
+                            {project.contractor ? (
+                              <div className="flex items-center gap-1">
+                                <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                                  <a
+                                    href={project.link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:underline"
+                                  >
+                                    {project.company}
+                                  </a>
+                                </h3>
+                                <span className="text-gray-500">/</span>
+
+                                <a
+                                  href={project.contractor.link}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="text-lg font-bold text-white hover:text-[#FF851B] hover:underline transition-colors"
+                                >
+                                  {project.contractor.name}
+                                </a>
+                              </div>
+                            ) : (
+                              <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                                <a
+                                  href={project.link}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="hover:underline"
+                                >
+                                  {project.company}
+                                </a>
+                              </h3>
+                            )}
+                          </div>
                           <div className="flex items-center gap-2">
                             <span className="text-xs text-gray-400 font-mono">
                               {project.years}
@@ -117,6 +152,13 @@ const History = ({ title, anchor }: HistoryProps) => {
                         <p className="text-[#FF851B] font-medium text-sm mt-1">
                           {project.role}
                         </p>
+
+                        {/* Description */}
+                        {project.description && (
+                          <p className="text-gray-300 text-xs mt-1">
+                            {project.description}
+                          </p>
+                        )}
                       </div>
                     </div>
 
