@@ -30,8 +30,6 @@ const History = ({ title, anchor }: HistoryProps) => {
         {/* Timeline */}
         <div className="relative max-w-4xl mx-auto">
           {/* Timeline line */}
-          <div className="absolute left-8 top-0 w-1 h-full bg-gradient-to-b from-[#FF851B]/30 via-[#FF851B]/20 to-[#FF851B]/30"></div>
-
           <div className="space-y-4">
             {HISTORY.map((project) => (
               <ExperienceCard

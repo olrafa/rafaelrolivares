@@ -25,8 +25,8 @@ const getLocationIcon = (location: string) => {
       return "🇧🇷";
     case "NL":
       return "🇳🇱";
-      case "US":
-        return "🇺🇸"
+    case "US":
+      return "🇺🇸";
     case "Remote":
       return "🌍";
     default:
@@ -37,42 +37,24 @@ const getLocationIcon = (location: string) => {
 const ExperienceCard = ({ project }: ExperienceCardProps) => {
   return (
     <div className="relative">
-      {/* Timeline dot */}
-      <div className="absolute left-6 w-3 h-3 bg-[#FF851B] rounded-full border-2 border-black z-10"></div>
+      {/* Timeline dot - adjusted for mobile */}
 
-      {/* Content card */}
-      <div className="ml-14">
+
+      {/* Content card - reduced left margin on mobile */}
+      <div >
         <div className="modern-card p-4 relative group hover:scale-102 transition-transform duration-300">
-          {/* Header row with logos, company, years, and type */}
-          <div className="flex items-start gap-3 mb-3">
-            {/* Logos container */}
-            <div className="flex items-center gap-2 flex-shrink-0">
-              {/* Company logo */}
-              {project.img && (
-                <img
-                  src={project.img}
-                  alt={`${project.company} logo`}
-                  className="h-8 w-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
-                />
-              )}
-              {/* Contractor logo */}
-              {project.contractor?.img && (
-                <img
-                  src={project.contractor.img}
-                  alt={`${project.contractor.name} logo`}
-                  className="h-8 w-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
-                />
-              )}
-            </div>
-
-            {/* Company info */}
-            <div className="flex-1 min-w-0">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-                <div className="flex items-center gap-2">
-                  {/* Company name or Company/Client */}
+          
+          {/* Mobile: simplified layout, Desktop: original layout */}
+          <div className="block sm:hidden">
+            {/* Mobile layout */}
+            <div className="space-y-2">
+              {/* Header with company info */}
+              <div className="flex items-start justify-between gap-2">
+                <div className="flex-1 min-w-0">
+                  {/* Company name(s) - simplified for mobile */}
                   {project.contractor ? (
-                    <div className="flex items-center gap-2">
-                      <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                    <div className="space-y-1">
+                      <h3 className="text-base font-bold text-white group-hover:text-[#FF851B] transition-colors leading-tight">
                         <a
                           href={project.link}
                           target="_blank"
@@ -82,18 +64,20 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                           {project.company}
                         </a>
                       </h3>
-                      <span className="text-gray-400 text-sm">/</span>
-                      <a
-                        href={project.contractor.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-lg font-bold text-white hover:text-[#FF851B] hover:underline transition-colors"
-                      >
-                        {project.contractor.name}
-                      </a>
+                      <div className="flex items-center gap-2 text-sm">
+                        <span className="text-gray-400">para</span>
+                        <a
+                          href={project.contractor.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-bold text-white hover:text-[#FF851B] hover:underline transition-colors"
+                        >
+                          {project.contractor.name}
+                        </a>
+                      </div>
                     </div>
                   ) : (
-                    <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                    <h3 className="text-base font-bold text-white group-hover:text-[#FF851B] transition-colors leading-tight">
                       <a
                         href={project.link}
                         target="_blank"
@@ -105,51 +89,183 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                     </h3>
                   )}
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-xs text-gray-400 font-mono">
-                    {project.years}
-                  </span>
 
-                  {project.type && (
-                    <span
-                      className={`px-2 py-0.5 text-xs font-mono uppercase tracking-wider border ${getTypeColor(project.type)}`}
-                    >
-                      {project.type}
-                    </span>
+                {/* Logos - top right on mobile */}
+                <div className="flex items-center gap-1.5 flex-shrink-0">
+                  {project.img && (
+                    <img
+                      src={project.img}
+                      alt={`${project.company} logo`}
+                      className="h-6 w-6 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                    />
                   )}
-                  <span className="text-sm">
-                    {getLocationIcon(project.location)}
-                  </span>
+                  {project.contractor?.img && (
+                    <img
+                      src={project.contractor.img}
+                      alt={`${project.contractor.name} logo`}
+                      className="h-6 w-6 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                    />
+                  )}
                 </div>
               </div>
 
               {/* Role */}
-              <p className="text-[#FF851B] font-medium text-sm mt-2">
+              <p className="text-[#FF851B] font-medium text-sm">
                 {project.role}
               </p>
 
               {/* Description */}
               {project.description && (
-                <p className="text-gray-300 text-xs mt-1">
+                <p className="text-gray-300 text-xs leading-relaxed">
                   {project.description}
                 </p>
+              )}
+
+              {/* Metadata row */}
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                <span className="text-xs text-gray-400 font-mono">
+                  {project.years}
+                </span>
+                
+                {project.type && (
+                  <span
+                    className={`px-1.5 py-0.5 text-xs font-mono uppercase tracking-wider border rounded ${getTypeColor(project.type)}`}
+                  >
+                    {project.type}
+                  </span>
+                )}
+                
+                <span className="text-sm">
+                  {getLocationIcon(project.location)}
+                </span>
+              </div>
+
+              {/* Tech stack */}
+              {project.stack.length > 0 && (
+                <div className="flex flex-wrap gap-1 pt-1">
+                  {project.stack.map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-1.5 py-0.5 bg-gray-800/50 border border-gray-700 text-gray-300 text-xs font-mono rounded"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
               )}
             </div>
           </div>
 
-          {/* Tech stack */}
-          {project.stack.length > 0 && (
-            <div className="flex flex-wrap gap-1 mt-2">
-              {project.stack.map((tech) => (
-                <span
-                  key={tech}
-                  className="px-2 py-0.5 bg-gray-800/50 border border-gray-700 text-gray-300 text-xs font-mono rounded"
-                >
-                  {tech}
-                </span>
-              ))}
+          {/* Desktop layout - original */}
+          <div className="hidden sm:block">
+            {/* Header row with logos, company, years, and type */}
+            <div className="flex items-start gap-3 mb-3">
+              {/* Logos container */}
+              <div className="flex items-center gap-2 flex-shrink-0">
+                {/* Company logo */}
+                {project.img && (
+                  <img
+                    src={project.img}
+                    alt={`${project.company} logo`}
+                    className="h-8 w-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                  />
+                )}
+                {/* Contractor logo */}
+                {project.contractor?.img && (
+                  <img
+                    src={project.contractor.img}
+                    alt={`${project.contractor.name} logo`}
+                    className="h-8 w-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                  />
+                )}
+              </div>
+
+              {/* Company info */}
+              <div className="flex-1 min-w-0">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                  <div className="flex items-center gap-2">
+                    {/* Company name or Company/Client */}
+                    {project.contractor ? (
+                      <div className="flex items-center gap-2">
+                        <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                          <a
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:underline"
+                          >
+                            {project.company}
+                          </a>
+                        </h3>
+                        <span className="text-gray-400 text-sm">/</span>
+                        <a
+                          href={project.contractor.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-lg font-bold text-white hover:text-[#FF851B] hover:underline transition-colors"
+                        >
+                          {project.contractor.name}
+                        </a>
+                      </div>
+                    ) : (
+                      <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                        <a
+                          href={project.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:underline"
+                        >
+                          {project.company}
+                        </a>
+                      </h3>
+                    )}
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs text-gray-400 font-mono">
+                      {project.years}
+                    </span>
+
+                    {project.type && (
+                      <span
+                        className={`px-2 py-0.5 text-xs font-mono uppercase tracking-wider border ${getTypeColor(project.type)}`}
+                      >
+                        {project.type}
+                      </span>
+                    )}
+                    <span className="text-sm">
+                      {getLocationIcon(project.location)}
+                    </span>
+                  </div>
+                </div>
+
+                {/* Role */}
+                <p className="text-[#FF851B] font-medium text-sm mt-2">
+                  {project.role}
+                </p>
+
+                {/* Description */}
+                {project.description && (
+                  <p className="text-gray-300 text-xs mt-1">
+                    {project.description}
+                  </p>
+                )}
+              </div>
             </div>
-          )}
+
+            {/* Tech stack */}
+            {project.stack.length > 0 && (
+              <div className="flex flex-wrap gap-1 mt-2">
+                {project.stack.map((tech) => (
+                  <span
+                    key={tech}
+                    className="px-2 py-0.5 bg-gray-800/50 border border-gray-700 text-gray-300 text-xs font-mono rounded"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </div>
