@@ -1,3 +1,5 @@
+import sp from "../assets/sp-unsplash.jpg"
+
 const Contact = () => {
   return (
     <section className="relative py-20 md:py-24" id="contato">
@@ -26,7 +28,7 @@ const Contact = () => {
             {/* Background image */}
             <div className="absolute inset-0">
               <img
-                src="/src/assets/sp-unsplash.jpg"
+                src={sp.src}
                 alt="São Paulo cityscape"
                 className="w-full h-full object-cover opacity-50"
               />
@@ -103,33 +105,15 @@ const Contact = () => {
                     </div>
                   </div>
 
-                  {/* CTA Button */}
                 </div>
               </div>
             </div>
 
-            {/* Decorative elements */}
+      
           </div>
         </div>
 
-        {/* CTA Section */}
-        {/*  <div className="mt-16 text-center">
-          <div className="modern-card p-8 max-w-2xl mx-auto">
-            <h3 className="text-2xl font-bold text-[#FF851B] mb-4 uppercase tracking-wider">
-              Pronto para Começar?
-            </h3>
-            <p className="text-white/80 mb-6">
-              Vamos discutir como posso ajudar a transformar suas ideias em
-              realidade
-            </p>
-            <a
-              href="mailto:rafael504@proton.me"
-              className="btn-primary inline-block px-8 py-3 text-lg font-bold uppercase tracking-wider hover:transform hover:scale-105 transition-all duration-300"
-            >
-              Enviar Mensagem
-            </a>
-          </div>
-        </div> */}
+
       </div>
     </section>
   );
