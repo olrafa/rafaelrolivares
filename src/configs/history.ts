@@ -6,7 +6,7 @@ import oceanPactLogo from "../assets/oceanpact.png";
 import deliverect from "../assets/deliverect.png";
 import stantec from "../assets/stantec.png";
 import eur from "../assets/eur.png";
-import here from "../assets/here.png";
+import here from "../assets/here_logo.jpeg";
 import usp from "../assets/uspoficial_logo.jpeg";
 import codaisseur from "../assets/development_bootcamp_logo.jpeg";
 import portoCentral from "../assets/portocentral.png";
