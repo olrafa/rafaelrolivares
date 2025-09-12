@@ -24,14 +24,14 @@ const Contact = () => {
           {/* Contact Info */}
           <div className="space-y-8">
             <div className="modern-card p-8">
-              <h3 className="text-2xl font-bold text-[#FF851B] mb-6 uppercase tracking-wider">
+              {/* <h3 className="text-2xl font-bold text-[#FF851B] mb-6 uppercase tracking-wider">
                 Vamos Conversar
               </h3>
               <p className="text-white/80 text-lg leading-relaxed mb-8">
                 Pronto para transformar suas ideias em soluções tecnológicas
                 inovadoras? Vamos discutir como posso ajudar com seu projeto GIS
                 ou desenvolvimento web.
-              </p>
+              </p> */}
 
               {/* Contact Methods */}
               <div className="space-y-4">

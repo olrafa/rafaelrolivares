@@ -195,7 +195,7 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                             {project.company}
                           </a>
                         </h3>
-                        <span className="text-gray-400 text-sm">/</span>
+                        <span className="text-gray-400 text-sm">para</span>
                         <a
                           href={project.contractor.link}
                           target="_blank"

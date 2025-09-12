@@ -36,7 +36,7 @@ const Hero = () => (
             </span>
           </p>
           <p className="mt-4 text-lg text-white/70 md:text-xl">
-            Desenvolvendo soluções tecnológicas para análise geoespacial e
+            Desenvolvo aplicações para análise geoespacial e
             sistemas de informação geográfica
           </p>
         </div>
