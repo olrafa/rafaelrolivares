@@ -20,7 +20,7 @@ const Section = ({
   type,
 }: SectionProps) => {
   if (type === "history") {
-    return <History title={title} anchor={anchor}/>;
+    return <History title={title} anchor={anchor} />;
   }
   if (type === "contact") {
     return <Contact />;
@@ -106,7 +106,7 @@ const Section = ({
                             >
                               {tag}
                             </span>
-                          )
+                          ),
                         )}
                     </div>
                   </div>

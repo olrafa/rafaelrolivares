@@ -39,11 +39,9 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
     <div className="relative">
       {/* Timeline dot - adjusted for mobile */}
 
-
       {/* Content card - reduced left margin on mobile */}
-      <div >
+      <div>
         <div className="modern-card p-4 relative group hover:scale-102 transition-transform duration-300">
-          
           {/* Mobile: simplified layout, Desktop: original layout */}
           <div className="block sm:hidden">
             {/* Mobile layout */}
@@ -126,7 +124,7 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                 <span className="text-xs text-gray-400 font-mono">
                   {project.years}
                 </span>
-                
+
                 {project.type && (
                   <span
                     className={`px-1.5 py-0.5 text-xs font-mono uppercase tracking-wider border rounded ${getTypeColor(project.type)}`}
@@ -134,7 +132,7 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                     {project.type}
                   </span>
                 )}
-                
+
                 <span className="text-sm">
                   {getLocationIcon(project.location)}
                 </span>
