@@ -42,7 +42,7 @@ export const HISTORY: Project[] = [
     img: upsight.src,
     stack: ["Node", "ExpressJS", "Prisma", "Supabase", "PostgreSQL", "PostGIS"],
     location: "NL",
-    description: "Criação de banco de dados e API",
+    description: "Criação de banco de dados e API para aplicativo de comunidades locais",
   },
   {
     years: "2025",

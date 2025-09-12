@@ -52,12 +52,12 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                   {/* Company name(s) - simplified for mobile */}
                   {project.contractor ? (
                     <div className="space-y-1">
-                      <h3 className="text-base font-bold text-white group-hover:text-[#FF851B] transition-colors leading-tight">
+                      <h3 className="text-base font-bold text-white leading-tight">
                         <a
                           href={project.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="hover:underline"
+                          className="hover:text-[#FF851B] hover:underline transition-colors duration-200"
                         >
                           {project.company}
                         </a>
@@ -68,19 +68,19 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                           href={project.contractor.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="font-bold text-white hover:text-[#FF851B] hover:underline transition-colors"
+                          className="font-bold text-white hover:text-[#FF851B] hover:underline transition-colors duration-200"
                         >
                           {project.contractor.name}
                         </a>
                       </div>
                     </div>
                   ) : (
-                    <h3 className="text-base font-bold text-white group-hover:text-[#FF851B] transition-colors leading-tight">
+                    <h3 className="text-base font-bold text-white leading-tight">
                       <a
                         href={project.link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:underline"
+                        className="hover:text-[#FF851B] hover:underline transition-colors duration-200"
                       >
                         {project.company}
                       </a>
@@ -185,12 +185,12 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                     {/* Company name or Company/Client */}
                     {project.contractor ? (
                       <div className="flex items-center gap-2">
-                        <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                        <h3 className="text-lg font-bold text-white">
                           <a
                             href={project.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hover:underline"
+                            className="hover:text-[#FF851B] hover:underline transition-colors duration-200"
                           >
                             {project.company}
                           </a>
@@ -200,18 +200,18 @@ const ExperienceCard = ({ project }: ExperienceCardProps) => {
                           href={project.contractor.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-lg font-bold text-white hover:text-[#FF851B] hover:underline transition-colors"
+                          className="text-lg font-bold text-white hover:text-[#FF851B] hover:underline transition-colors duration-200"
                         >
                           {project.contractor.name}
                         </a>
                       </div>
                     ) : (
-                      <h3 className="text-lg font-bold text-white group-hover:text-[#FF851B] transition-colors">
+                      <h3 className="text-lg font-bold text-white">
                         <a
                           href={project.link}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="hover:underline"
+                          className="hover:text-[#FF851B] hover:underline transition-colors duration-200"
                         >
                           {project.company}
                         </a>
