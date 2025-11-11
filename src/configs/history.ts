@@ -14,6 +14,7 @@ import portoSantos from "../assets/portosantos.png";
 import guardioes from "../assets/guardioes2.jpg";
 import portoAcu from "../assets/portoacu.png";
 import petrobras from "../assets/petrobras.png";
+import cineperto from "../assets/cineperto.png"
 
 export type Project = {
   company: string;
@@ -33,6 +34,17 @@ export type Project = {
 };
 
 export const HISTORY: Project[] = [
+  {
+    years: "2025",
+    company: "CinePerto",
+    link: "http://www.cineperto.com.br",
+    type: "Projeto",
+    role: "Full-Stack",
+    location: "BR",
+    description: "Agregador de sessões de cinema próximas ao usuário. Concepção e execução.",
+    img: cineperto.src,
+    stack: ["React", "NextJS", "Supabase", "PostgreSQL", "Playwright"]
+  },
   {
     years: "2025",
     company: "Upsight App",
