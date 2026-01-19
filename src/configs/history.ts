@@ -35,7 +35,7 @@ export type Project = {
 
 export const HISTORY: Project[] = [
   {
-    years: "2025",
+    years: "2025-2026",
     company: "CinePerto",
     link: "http://www.cineperto.com.br",
     type: "Projeto",
