@@ -14,7 +14,8 @@ import portoSantos from "../assets/portosantos.png";
 import guardioes from "../assets/guardioes2.jpg";
 import portoAcu from "../assets/portoacu.png";
 import petrobras from "../assets/petrobras.png";
-import cineperto from "../assets/cineperto.png"
+import cineperto from "../assets/cineperto.png";
+import environ from "../assets/environ.png";
 
 export type Project = {
   company: string;
@@ -41,23 +42,13 @@ export const HISTORY: Project[] = [
     type: "Projeto",
     role: "Full-Stack",
     location: "BR",
-    description: "Agregador de sessões de cinema próximas ao usuário. Concepção e execução.",
+    description:
+      "Agregador de sessões de cinema próximas ao usuário — concepção e execução",
     img: cineperto.src,
-    stack: ["React", "NextJS", "Supabase", "PostgreSQL", "Playwright"]
+    stack: ["React", "NextJS", "Supabase", "PostgreSQL", "Playwright"],
   },
   {
-    years: "2025",
-    company: "Upsight App",
-    link: "https://www.upsight.space/",
-    type: "Projeto",
-    role: "Backend",
-    img: upsight.src,
-    stack: ["Node", "ExpressJS", "Prisma", "Supabase", "PostgreSQL", "PostGIS"],
-    location: "NL",
-    description: "Criação de banco de dados e API para aplicativo de comunidades locais",
-  },
-  {
-    years: "2025",
+    years: "2025-2026",
     company: "TetraTech",
     link: "https://www.tetratech.com.br/",
     type: "Projeto",
@@ -71,6 +62,34 @@ export const HISTORY: Project[] = [
       link: "https://www.portocentral.com.br/",
       img: portoCentral.src,
     },
+  },
+  {
+    years: "2025-2026",
+    company: "EnvironPact",
+    link: "https://environpact.com/",
+    type: "Projeto",
+    img: environ.src,
+    role: "Frontend",
+    stack: ["React", "NextJS"],
+    location: "BR",
+    contractor: {
+      name: "Porto do Açu",
+      link: "https://portodoacu.com.br/",
+      img: portoAcu.src,
+    },
+    description: "Expansão de portal de monitoramento oceanográfico",
+  },
+  {
+    years: "2025",
+    company: "Upsight App",
+    link: "https://www.upsight.space/",
+    type: "Projeto",
+    role: "Backend",
+    img: upsight.src,
+    stack: ["Node", "ExpressJS", "Prisma", "Supabase", "PostgreSQL", "PostGIS"],
+    location: "NL",
+    description:
+      "Criação de banco de dados e API para aplicativo de comunidades locais",
   },
   {
     years: "2025",
